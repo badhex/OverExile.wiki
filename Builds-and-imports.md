@@ -1,24 +1,57 @@
-Open **Builds → Import** in Solved Exile. Pick the method that matches what you have.
+Open **Builds → Import** in the OverExile desktop app. Choose the method that matches your source.
 
 | Starting point | Method |
 | --- | --- |
-| Public Mobalytics PoE2 guide URL | Use **Import a Mobalytics guide** in OverExile 0.2.2. |
+| Public PoE2 guide or Path of Building 2 share URL | In 0.3.0, use **Import a guide**. [Guide import support by site](#guide-import-support-by-site) |
+| Mobalytics guide URL on 0.2.2 | Use **Import a Mobalytics guide** to import one variant. |
 | A planner build code | Use **Paste a build**. |
 | A supported build file | Use **File**. |
 | Local builds in another browser profile | Export the library with the bundled browser companion. |
 
+## Import a guide in 0.3.0
+
+1. Open **Builds → Import → Import a guide**.
+2. Paste the public HTTPS link into **Guide URL**. The **?** beside the field lists the supported sites.
+3. Select **Load guide**.
+4. Choose what to import.
+
+   - For all stages, select **Import full guide as one build**.
+   - For one stage, choose a **Build variant**, then select **Import selected variant**.
+   - If only individual variants fit, choose one and select **Import as new build**.
+5. Select **Save** in Solved Exile to keep the new build.
+
+Use the build’s loadout selector to switch between imported stages. Open **Notes** for guide text and advice for each stage.
+
+## Guide import support by site
+
+**Yes** means the importer reads the data the author supplies. **Linked** means the data comes from a supported build linked on the page. **No** marks an unsupported field or source.
+
+| Source and accepted link | Variants in one build | Items | Skills and supports | Allocated passives | Notes |
+| --- | --- | --- | --- | --- | --- |
+| **Mobalytics** (`mobalytics.gg`), published PoE2 profile or featured build guide | All published variants | Yes | Yes | Yes | Guide text and notes for each variant |
+| **Maxroll** (`maxroll.gg`), PoE2 guide with an embedded or linked planner, or a direct planner link | Named profiles and progression steps | Yes | Yes | Yes | Planner notes and, for guide links, article text |
+| **RaidDex** (`raiddex.com`), individual PoE2 build page | Published setups | Yes, including socketed items | Yes | Yes | Setup notes and leveling advice |
+| **PoE2 Vault** (`poe2vault.com`), individual build page | One setup only | Equipment with a published base type | Skill groups and supports | **No** | Guide text, equipment recommendations and suggested passive routes |
+| **PoE Vault** (`poe-vault.com`), PoE2 article with a supported build link | Linked builds and their loadouts | Linked | Linked | Linked | Article text and linked build notes |
+| **PoEBuilds.cc**, individual `/poe2/build/…` page with a supported build link | Linked builds and their loadouts | Linked | Linked | Linked | Build title, author, links and linked build notes |
+| **pobb.in**, individual Path of Building 2 share | Existing loadouts in the export | Yes | Yes | Yes | Notes in the export |
+| **poe.ninja**, `/poe2/pob/…` share | Existing loadouts in the export | Yes | Yes | Yes | Notes in the export |
+| **Maxroll**, `/poe2/pob/…` share | Existing loadouts in the export | Yes | Yes | Yes | Notes in the export |
+| PoE1 builds, sign-in-only pages, build directories, standalone video URLs, or sites outside this table | No | No | No | No | No |
+
+For a PoE2 Vault build, open **Notes** to follow the suggested route. The imported build starts with an empty passive tree.
+
+For a Path of Building 2 share, the full import keeps the sets in the file. Multiple named passive trees can also appear in **Build variant**. Selecting one uses the gear and skill sets with matching names.
+
+On PoEBuilds.cc, distinct linked builds keep their loadouts. The importer skips repeated share links.
+
+If a unique item’s base is unclear in Mobalytics or RaidDex, check **Notes** for its name and modifiers.
+
 ## Import a public Mobalytics guide
 
-1. Open **Builds → Import → Import a Mobalytics guide**.
-2. Paste the guide URL into **Guide URL**. [Example public guide](https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/plant-druid-perfected)
-3. Select **Load guide**.
-4. Select the variant that matches your progression.
-5. Select **Import as new build**.
-6. Select **Save** in Solved Exile to keep the build in your library.
+In **0.2.2**, open **Builds → Import → Import a Mobalytics guide**. Paste the guide URL and select **Load guide**. Choose a variant, select **Import as new build**, then select **Save**. [Example public Mobalytics guide](https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/plant-druid-perfected)
 
-![Guide URL, variant selector, and Import as new build for Plant Druid Perfected.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/guide-import.png)
-
-When the guide leaves a unique item’s base type ambiguous, look in **Notes** for its slot, name, and modifiers.
+![The 0.2.2 Mobalytics importer with the Plant Druid Perfected variant selector.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/guide-import.png)
 
 ## Paste a code or choose a file
 
@@ -43,6 +76,16 @@ OverExile can import a Firefox local build library on first launch. For another 
 ```
 
 The file contains your saved build codes. Keep it private. The importer preserves newer saved copies and the current selection. An export can contain up to 1,024 builds and 2 MiB of merged library data. [Browser companion instructions and platform examples](https://github.com/badhex/OverExile/blob/main/browser-import/README.md)
+
+## Open a saved build
+
+Open **Builds → My builds** and select **Open** beside the build you want. In 0.3.0, the **Library** search stays on **PoE2** and the **PoE1** button is disabled.
+
+| What you see | What to do |
+| --- | --- |
+| The build stays on **Loading** | Select **Close My builds** to return to the planner. |
+| An error appears beside the build | Select **Retry** to open it again or **Versions** to see its saved history. If you have a build code or file, select **Import**. |
+| A realm choice appears over **My builds** | Select **Switch to 0.5 Live** to open the original Live build. Select **Open copy in 1.0 PTR** to use a copy on the test realm. |
 
 ## Sign in to Solved Exile
 

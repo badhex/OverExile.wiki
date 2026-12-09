@@ -4,13 +4,19 @@ OverExile keeps a tray icon while the game is closed. On macOS, look in the menu
 
 | Tray control | Use it to… |
 | --- | --- |
-| **Show / resume** | Resume a paused or collapsed overlay. Open the passive tree to see it. |
+| **Show / resume** | Resume a paused or collapsed overlay. Open **Passives** to see it. In 0.3.0, **Inventory** and **Skills** also show guide buttons. |
 | **Pause overlay** | Hide the overlay until you resume it. |
 | **Check for updates** | Check for a stable release for your platform. |
 | **Automatic updates** | Save your preference for automatic checks and restarts. |
 | **Install update and restart** | Apply a downloaded release and restart OverExile. Save your build first. |
 | **Open release page** | Open the release downloads in your browser. |
 | **Quit OverExile** | Close the desktop companion. |
+
+## Reload the overlay
+
+In **0.3.0**, select **↻ Reload OverExile** beside the **OverExile** version in the upper-right bar. It closes and reopens the overlay with the same profile and realm. If the planner asks about unsaved changes, select **Stay** to keep editing or **Leave** to continue the reload.
+
+If **Retry** still appears after you sign in, save any planner edits and reload the overlay. Open **Builds → My builds** and select your cloud build again. [Saved build controls](https://github.com/badhex/OverExile/wiki/Builds-and-imports#open-a-saved-build)
 
 ## Install an update
 
@@ -29,12 +35,14 @@ For a source build, a modified installation, or an archive without an updater, d
 
 | Symptom | What to check |
 | --- | --- |
-| **The tray icon is present, but the overlay is hidden.** | Select **Show / resume**. Open the PoE2 passive tree and restore the game window. With `--focus-only`, focus PoE2 or OverExile. |
+| **The tray icon is present, but the overlay is hidden.** | Restore the game window and select **Show / resume**. Open **Passives**, or in 0.3.0, **Inventory** or **Skills**. With `--focus-only`, focus PoE2 or OverExile. |
 | **The planner opens, but there are no marks.** | Select a build, choose **Classic → Passives**, then switch to **Game tree**. The 0.2.x comparison uses the public PoE2 0.5.5 graph, Solved Exile tree version 5. |
 | **Marks vanish after a large zoom or pan.** | Give OverExile time to match the visible passives again. At an extreme starting zoom, zoom out one step. |
 | **A tooltip or side panel covers some highlights.** | Move the pointer or close the covering panel. OverExile clips highlights at the tooltip and HUD boundaries. |
 | **My saved build is missing.** | Check **Live** versus **PTR** and the active build in **Builds**. On Linux, reconnect your build after changing between GTK and Qt. [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports) |
-| **A Mobalytics URL does not load.** | Check that the guide is public and belongs to PoE2. Use **Import a Mobalytics guide** in OverExile 0.2.2. |
+| **A guide URL does not load.** | In 0.3.0, open **Import a guide** and select **?**. Use a public HTTPS link to an individual PoE2 guide or build share. [Supported links by site](https://github.com/badhex/OverExile/wiki/Builds-and-imports#guide-import-support-by-site) |
+| **A PoE2 Vault build imports with an empty passive tree.** | Open **Notes** for the guide’s suggested route. PoE2 Vault publishes those recommendations as text. |
+| **The guide button asks for a planner panel in Workstation.** | Open the in-game passive tree. In Workstation, select **Add panel**, then **Gear** for the Items guide or **Skills** for the Skills guide. |
 | **A Windows runtime DLL is missing or macOS cannot capture the game.** | Follow your platform’s runtime or screen-recording steps. [Installation](https://github.com/badhex/OverExile/wiki/Installation) |
 | **No file picker appears on KDE.** | Check the Qt Quick Controls, Dialogs, and Templates packages listed in the release’s `RUNTIME.md`. |
 | **Sign-in asks whether to leave the page.** | On KDE, select **Stay** to keep the draft open or **Leave** to reload after linking the account. |

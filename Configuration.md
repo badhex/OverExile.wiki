@@ -1,6 +1,8 @@
 ## Open OverExile settings
 
-In **0.2.2**, select the **OverExile version button** in the upper-right version bar. It opens **Config → OverExile**. You can also select **OverExile** immediately below **Notes** in the Config sidebar.
+In **0.2.2** and **0.3.0**, select the **OverExile version button** in the upper-right version bar. It opens **Config → OverExile**. You can also select **OverExile** immediately below **Notes** in the Config sidebar.
+
+In **0.3.0**, the **↻** button beside the version reopens the overlay with the current profile and realm. [Reload the overlay](https://github.com/badhex/OverExile/wiki/Updates-and-troubleshooting#reload-the-overlay)
 
 ![OverExile’s selected Config card with four highlight colors and the Show allocated, Reset colors, and Report bug buttons.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/config-card.png)
 

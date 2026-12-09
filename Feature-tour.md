@@ -15,6 +15,21 @@ The cyan paths lead to passives your build still needs. The colored dots and per
 
 OverExile leaves uncertain positions unmarked. Hovering a game tooltip or opening a side panel can cover part of the tree. The comparison uses the exposed area.
 
+## Compare items and skills in game
+
+In **0.3.0**, select a build in Solved Exile. Use PoE2’s mouse-and-keyboard layout to open either guide.
+
+| In-game panel | Where to open the guide | What you can compare |
+| --- | --- | --- |
+| **Inventory** | Select **Items guide** at the left edge, just above the first backpack row. | Equipped gear and the items in your build |
+| **Skills** | Select **Skills guide** just above the first skill row. | Your socketed gems and the skill and support links in your build |
+
+The guide opens near the middle of the game window. Select an item or gem in the guide to inspect it. Click through a transparent area to interact with PoE2. Select the guide button again to close it.
+
+You can hover over an inventory item and keep the guide visible. OverExile checks several parts of the equipment area and backpack grid while the tooltip is open.
+
+When several game panels are open, OverExile follows the one you opened last. For example, open **Passives**, then **Inventory**, to see the **Items guide** button. Close **Inventory** to return to **Passives**.
+
 ## Switch to the full planner
 
 Use the square toolbar switch to move between **Game tree** and **Planner**. The overlay starts on **Game tree**. In **Planner**, you can edit the build, view its **Items** and **Skills**, and inspect **Calcs**.
@@ -31,8 +46,4 @@ Select the switch again to return to the game tree. The game keeps its camera po
 
 ## Bring in a guide
 
-Version 0.2.2 adds a Mobalytics guide importer to **Builds → Import**. Paste a public PoE2 guide URL, load the guide, and select its variant.
-
-![Mobalytics guide importer showing the public Plant Druid Perfected guide and its variant selector.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/guide-import.png)
-
-Select **Import as new build**, then use **Save** in Solved Exile. File imports, build codes, and browser libraries are covered in [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports).
+In **0.3.0**, open **Builds → Import → Import a guide**. Paste a public PoE2 guide URL and select **Load guide**. You can keep all published stages in one build or import a single variant. The **?** beside **Guide URL** lists supported sites. [Import instructions and support by site](https://github.com/badhex/OverExile/wiki/Builds-and-imports#guide-import-support-by-site)
