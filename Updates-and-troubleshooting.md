@@ -1,0 +1,45 @@
+## Use the system tray
+
+OverExile keeps a tray icon while the game is closed. On macOS, look in the menu bar. Linux requires a StatusNotifierItem tray host, such as KDE Plasma.
+
+| Tray control | Use it to… |
+| --- | --- |
+| **Show / resume** | Resume a paused or collapsed overlay. Open the passive tree to see it. |
+| **Pause overlay** | Hide the overlay until you resume it. |
+| **Check for updates** | Check for a stable release for your platform. |
+| **Automatic updates** | Save your preference for automatic checks and restarts. |
+| **Install update and restart** | Apply a downloaded release and restart OverExile. Save your build first. |
+| **Open release page** | Open the release downloads in your browser. |
+| **Quit OverExile** | Close the desktop companion. |
+
+## Install an update
+
+A complete managed installation checks at startup and every six hours by default. The updater checks the archive against `SHA256SUMS` and the GitHub asset digest when available.
+
+1. Save any planner edits.
+2. Select **Check for updates** in the tray.
+3. Once the download finishes, select **Install update and restart**. The planner also offers **OverExile update ready · restart**.
+4. After the restart, check the installed version with `--version`.
+
+Automatic restarts wait for an idle overlay and saved planner edits. Sign-in also postpones a restart. The standalone planner requires an explicit restart. If the new app fails to start, the updater restores the previous release. If the new app runs without confirming startup, the updater retains both releases and reports the result.
+
+For a source build, a modified installation, or an archive without an updater, download the next release manually. Extract it into a separate writable folder. Saved builds and profiles live outside the installation folder. [Installation](https://github.com/badhex/OverExile/wiki/Installation)
+
+## Troubleshoot by symptom
+
+| Symptom | What to check |
+| --- | --- |
+| **The tray icon is present, but the overlay is hidden.** | Select **Show / resume**. Open the PoE2 passive tree and restore the game window. With `--focus-only`, focus PoE2 or OverExile. |
+| **The planner opens, but there are no marks.** | Select a build, choose **Classic → Passives**, then switch to **Game tree**. The 0.2.x comparison uses the public PoE2 0.5.5 graph, Solved Exile tree version 5. |
+| **Marks vanish after a large zoom or pan.** | Give OverExile time to match the visible passives again. At an extreme starting zoom, zoom out one step. |
+| **A tooltip or side panel covers some highlights.** | Move the pointer or close the covering panel. OverExile clips highlights at the tooltip and HUD boundaries. |
+| **My saved build is missing.** | Check **Live** versus **PTR** and the active build in **Builds**. On Linux, reconnect your build after changing between GTK and Qt. [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports) |
+| **A Mobalytics URL does not load.** | Check that the guide is public and belongs to PoE2. Use **Import a Mobalytics guide** in OverExile 0.2.2. |
+| **A Windows runtime DLL is missing or macOS cannot capture the game.** | Follow your platform’s runtime or screen-recording steps. [Installation](https://github.com/badhex/OverExile/wiki/Installation) |
+| **No file picker appears on KDE.** | Check the Qt Quick Controls, Dialogs, and Templates packages listed in the release’s `RUNTIME.md`. |
+| **Sign-in asks whether to leave the page.** | On KDE, select **Stay** to keep the draft open or **Leave** to reload after linking the account. |
+| **The update action is unavailable.** | Finish sign-in, then check the tray status. For an incomplete or modified install, download a fresh archive. |
+
+## Report a problem
+
+Include the OverExile version, operating system, desktop session, game patch, and steps that reproduce the problem. On Linux, include your overlay backend. Use `--inspect` to check game detection. Review any screenshot or log for private information before attaching it. [Command line](https://github.com/badhex/OverExile/wiki/Command-line) · [Bug report](https://github.com/badhex/OverExile/issues/new?template=bug_report.md)

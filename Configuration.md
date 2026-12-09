@@ -1,0 +1,48 @@
+## Open OverExile settings
+
+In **0.2.2**, select the **OverExile version button** in the upper-right version bar. It opens **Config → OverExile**. You can also select **OverExile** immediately below **Notes** in the Config sidebar.
+
+![OverExile’s selected Config card with four highlight colors and the Show allocated, Reset colors, and Report bug buttons.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/config-card.png)
+
+In **0.2.1**, open **OverExile** beside **Compare**. That version uses **Allocated: Off/On** for matching passives. Version 0.2.2 adds the color editors.
+
+## Change the highlight colors
+
+| Field | Default | Meaning |
+| --- | --- | --- |
+| Needs allocation | `#00e5ff` | A planned passive or path still needs allocation. |
+| Incorrect allocation | `#ff3545` | A verified allocation falls outside the build. |
+| Allocated | `#68b8c4` | A verified allocation matches the build. |
+| Search matches | `#ff6767` | A passive matches the tree search. |
+
+1. Under **Highlight colors**, select the swatch for the mark you want to change.
+2. Adjust its red, green, and blue sliders. You can also enter a six-digit hex value and press **Enter**.
+3. To include matching nodes and paths on the tree, select **Show allocated**.
+4. To restore all four default colors, select **Reset colors**.
+
+![Red, Green, and Blue sliders expanded for the Needs allocation swatch.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/color-controls.png)
+
+OverExile saves the colors and **Show allocated** in the planner profile.
+
+## Choose the planner layout
+
+Use Solved Exile’s **Classic** appearance and the **Passives** tab for a click-through game tree. **Atlas**, **Workstation**, and **Nostalgia** use the full planner. The toolbar switch changes between **Game tree** and **Planner** in Classic.
+
+## Control visibility
+
+The overlay normally stays visible over PoE2 after focus moves to another monitor. On KDE Wayland, other applications and the system tray can cover it.
+
+| Desired behavior | Setting |
+| --- | --- |
+| Hide the overlay while you use another application | Launch with `--focus-only`. |
+| Keep the overlay off until you need it | Select **Pause overlay** in the tray. Select **Show / resume** to bring it back. |
+| Start each session hidden | Launch with `--start-paused`. |
+| Edit a build in a normal window | Launch with `--planner-only`. |
+
+## Realm, profile, and native guide
+
+**Live** and **PTR** have separate planner state. OverExile remembers the last selected realm. Use `--planner-realm live` or `--planner-realm ptr` to choose the starting realm.
+
+OverExile keeps its web profile in the operating system’s local application data directory. Use `--data-dir PATH` to choose another directory. On Linux, the Qt and GTK backends keep separate browser stores.
+
+OverExile can write `OverExile.build` to PoE2’s `BuildPlanner` directory. Use `--build-planner PATH` to specify that directory. Use `--no-native-guide` for desktop comparison alone. [Command line](https://github.com/badhex/OverExile/wiki/Command-line)

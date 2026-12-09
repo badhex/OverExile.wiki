@@ -1,0 +1,38 @@
+## Compare your character with a build
+
+Open the PoE2 passive tree and select your build in Solved Exile. In **Game tree**, your normal game controls pan, zoom, and allocate passives. The planner’s visible controls accept clicks.
+
+![Live PoE2 passive tree with cyan planned paths, red differences, and Solved Exile’s DPS Node power inspector.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/passive-tree.png)
+
+The cyan paths lead to passives your build still needs. The colored dots and percentage labels show the selected **Node power** calculation.
+
+| Default mark | What it tells you |
+| --- | --- |
+| Cyan node or path | The selected build calls for this allocation. |
+| Red node or path | OverExile detected an allocation outside the selected build. |
+| Muted cyan | The allocation matches the build. Enable **Show allocated** to see it. |
+| Coral ring | The passive matches your tree search. |
+
+OverExile leaves uncertain positions unmarked. Hovering a game tooltip or opening a side panel can cover part of the tree. The comparison uses the exposed area.
+
+## Switch to the full planner
+
+Use the square toolbar switch to move between **Game tree** and **Planner**. The overlay starts on **Game tree**. In **Planner**, you can edit the build, view its **Items** and **Skills**, and inspect **Calcs**.
+
+![The Game tree switch on the Solved Exile toolbar.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/tree-switch.png)
+
+Select the switch again to return to the game tree. The game keeps its camera position and allocations.
+
+## Find a passive or compare its effect
+
+- Enter a name or stat in **Search nodes** to highlight tree matches.
+- Open **Node power** and choose **DPS**, **Defence**, or **Both** to see Solved Exile’s calculation.
+- Press **Ctrl+K** for the planner search palette while the expanded overlay or game has focus.
+
+## Bring in a guide
+
+Version 0.2.2 adds a Mobalytics guide importer to **Builds → Import**. Paste a public PoE2 guide URL, load the guide, and select its variant.
+
+![Mobalytics guide importer showing the public Plant Druid Perfected guide and its variant selector.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/guide-import.png)
+
+Select **Import as new build**, then use **Save** in Solved Exile. File imports, build codes, and browser libraries are covered in [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports).
