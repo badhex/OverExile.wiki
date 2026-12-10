@@ -49,7 +49,7 @@ With only **Passives** and **Inventory** open, closing **Inventory** returns the
 
 The **Items guide** opens with **Stash** collapsed so the equipment can use the available height. To see spare gear, expand **Stash**. If the equipment and Stash extend beyond the window, scroll over an item or drag their shared scrollbar.
 
-![The level 84 Plant Druid Items guide with equipment visible, Stash collapsed, and the Skills guide button available on the left.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/items-guide-032.png)
+![Full-screen Path of Exile 2 with the Act 1 Items guide open, Stash collapsed, and the character’s inventory visible on the right.](https://raw.githubusercontent.com/badhex/OverExile/22591983d1d5349f03bec731d1be881b2f06873665a119ab66357e2e3ad0076d/docs/screenshots/overexile-items-guide.png)
 
 ### Compare skill groups
 
