@@ -32,24 +32,34 @@ When OverExile matches the passive, Solved Exile’s tooltip shows its effect on
 
 ## Compare items and skills in game
 
-Select a build in Solved Exile. Use PoE2’s mouse-and-keyboard layout to open either guide.
+Select a build in Solved Exile. In PoE2’s mouse-and-keyboard layout, open **Inventory**, **Skills**, or both.
 
 | In-game panel | Where to open the guide | What you can compare |
 | --- | --- | --- |
-| **Inventory** | Select **Items guide** at the left edge, just above the first backpack row. | Equipped gear and the items in your build |
-| **Skills** | Select **Skills guide** just above the first skill row. | Your socketed gems and the skill and support links in your build |
+| **Inventory** | Select **Items guide** just below the gold total, at the panel’s left edge. | Equipped gear and spare items in the build’s Stash |
+| **Skills** | Select **Skills guide** at the panel’s lower-right edge, level with the Items guide button. | Your socketed gems and the build’s skill and support gems |
 
-The guide opens near the middle of the game window. Select an item or gem in the guide to inspect it. Click through a transparent area to interact with PoE2. Select the guide button again to close it.
+When both panels are open, their buttons stay visible. The active guide fits between the panels in a narrow, square-cornered frame. Select the other button to switch guides. Select the active button again to close the guide.
 
-You can hover over an inventory item and keep the guide visible. OverExile checks several parts of the equipment area and backpack grid while the tooltip is open.
+Select a guide item or gem to inspect it. Click an empty area of the translucent frame to interact with PoE2. If only the guide buttons are visible over the passive tree, **Ctrl+K** still opens planner search.
 
-When several game panels are open, OverExile follows the one you opened last. For example, open **Passives**, then **Inventory**, to see the **Items guide** button. Close **Inventory** to return to **Passives**.
+With only **Passives** and **Inventory** open, closing **Inventory** returns the overlay to the passive tree.
 
-The examples below show gear and gems from the level 84 loadout of *Plant Druid Perfected*.
+### Browse equipment and Stash
 
-![Items guide with equipped gear on the left and stash items from several stages on the right.](https://raw.githubusercontent.com/badhex/OverExile/8b674d9c1535abe776b91e0a7af0e4806e596cdb9b4607f3edf0c386b0e430ce/docs/screenshots/overexile-items-guide.png)
+The **Items guide** opens with **Stash** collapsed so the equipment can use the available height. To see spare gear, expand **Stash**. If the equipment and Stash extend beyond the window, scroll over an item or drag their shared scrollbar.
 
-![Skills guide with groups for Reap and Thunderstorm and their support gems.](https://raw.githubusercontent.com/badhex/OverExile/8b674d9c1535abe776b91e0a7af0e4806e596cdb9b4607f3edf0c386b0e430ce/docs/screenshots/overexile-skills-guide.png)
+![The level 84 Plant Druid Items guide with equipment visible, Stash collapsed, and the Skills guide button available on the left.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/items-guide-032.png)
+
+### Compare skill groups
+
+In the level 84 *Plant Druid Perfected* loadout, the **Cast on Critical** group includes **Thunderstorm** and **Bone Cage**. Select **Items guide** on the right to switch back to equipment.
+
+![The Skills guide showing the build’s gem groups, with the active Skills guide button on the left and Items guide on the right.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/skills-guide-032.png)
+
+### Read in-game tooltips
+
+Hover an item, skill gem, or support gem **in PoE2**. Its native tooltip shows through the part of either guide it overlaps. When a tooltip such as **Mana Remnants** covers most of **Skills**, OverExile looks for the title or exposed socket rows.
 
 ## Switch to the full planner
 

@@ -50,14 +50,17 @@ python3 native/kde-overlay/test_protocol.py
 
 The development guide also lists the WebKit, compositor, file-picker, guide-import, and sign-in tests. These tests use separate browser profiles and display sessions. [Detailed test procedures](https://github.com/badhex/OverExile/blob/main/docs/development.md#tests)
 
-On Linux with Xvfb, GTK 3, and WebKitGTK 4.1 available to Python, run the 0.3.1 toolbar and passive-tooltip checks from the repository root.
+On Linux with Xvfb, GTK 3, and WebKitGTK 4.1 available to Python, run these checks from the repository root.
 
 ```sh
 xvfb-run -a /usr/bin/python3 tests/bridge-webkit.py --current-toolbar-only
 xvfb-run -a /usr/bin/python3 tests/bridge-webkit.py --tooltip-only
+xvfb-run -a /usr/bin/python3 tests/bridge-webkit.py --game-guides-only
 ```
 
 The toolbar check covers the square switch, Config section picker, guide buttons, and click-through. The tooltip check covers node matching and confirms that the visible card leaves game input available.
+
+The game-guide check exercises both button locations, switching guides, and showing native game tooltips through the guide. It also checks **Ctrl+K** while both buttons are visible over the passive tree.
 
 ## How the overlay works
 

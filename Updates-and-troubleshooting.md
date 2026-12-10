@@ -25,7 +25,7 @@ A complete managed installation checks at startup and every six hours by default
 1. Save any planner edits.
 2. Select **Check for updates** in the tray.
 3. Once the download finishes, select **Install update and restart**. The planner also offers **OverExile update ready · restart**.
-4. After the restart, check the **OverExile** version in the planner’s upper-right bar. For 0.3.1, the command-line check prints `OverExile 0.3.1`. [Version command for each platform](https://github.com/badhex/OverExile/wiki/Command-line)
+4. After the restart, check for **OverExile v0.3.2** in the planner’s upper-right bar. The command-line check prints `OverExile 0.3.2`. [Version command for each platform](https://github.com/badhex/OverExile/wiki/Command-line)
 
 Automatic restarts wait for an idle overlay and saved planner edits. Sign-in also postpones a restart. The standalone planner requires an explicit restart. If the new app fails to start, the updater restores the previous release. If the new app runs without confirming startup, the updater retains both releases and reports the result.
 
@@ -36,10 +36,12 @@ For a source build, a modified installation, or an archive without an updater, d
 | Symptom | What to check |
 | --- | --- |
 | **The tray icon is present, but the overlay is hidden.** | Restore the game window and select **Show / resume**. Open **Passives**, **Inventory**, or **Skills**. With `--focus-only`, focus PoE2 or OverExile. |
-| **The planner opens, but there are no marks.** | Select a build, choose **Classic → Passives**, then switch to **Game tree**. Version 0.3.1 uses the public PoE2 0.5.5 graph, Solved Exile tree version 5. |
+| **The planner opens, but there are no marks.** | Select a build, choose **Classic → Passives**, then switch to **Game tree**. Version 0.3.2 uses the public PoE2 0.5.5 graph, Solved Exile tree version 5. |
 | **I see PoE2’s passive tooltip instead of the build stats.** | Focus PoE2. In **Game tree**, hover a highlighted, unallocated passive from your build or tree search. PoE2 keeps its own tooltip if OverExile cannot match the node. [Inspect an unallocated passive](https://github.com/badhex/OverExile/wiki/Feature-tour#inspect-an-unallocated-passive) |
-| **The Game tree switch is missing on the updated toolbar.** | Check the OverExile version in the upper-right bar. Version 0.3.1 supports the updated toolbar. In **Classic**, open **Passives** and look beside **Compare**. [Install an update](#install-an-update) |
-| **The Items or Skills guide button is missing.** | Use PoE2’s mouse-and-keyboard layout and open the corresponding game panel last. Look above the inventory grid or the first skill row. [Guide locations](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game) |
+| **The Game tree switch is missing on the updated toolbar.** | Check the OverExile version in the upper-right bar. Versions 0.3.1 and later support the updated toolbar. In **Classic**, open **Passives** and look beside **Compare**. [Install an update](#install-an-update) |
+| **I cannot find the Items or Skills guide button.** | Use PoE2’s mouse-and-keyboard layout. In **Inventory**, look just below the gold total at the left edge. In **Skills**, look at the same height on the right edge. Both buttons stay visible when both panels are open. [Guide locations](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game) |
+| **I can see equipped items but cannot find the build’s spare gear.** | Expand **Stash** in the Items guide. Scroll over an item or drag the shared scrollbar to see more rows. [Equipment and Stash](https://github.com/badhex/OverExile/wiki/Feature-tour#browse-equipment-and-stash) |
+| **A guide covers the place where a game tooltip normally opens.** | Hover the item or gem in PoE2. In 0.3.2 its tooltip shows through the overlapping part of either guide. [Read in-game tooltips](https://github.com/badhex/OverExile/wiki/Feature-tour#read-in-game-tooltips) |
 | **Marks vanish after a large zoom or pan.** | Give OverExile time to match the visible passives again. At an extreme starting zoom, zoom out one step. |
 | **A tooltip or side panel covers some highlights.** | Move the pointer or close the covering panel. OverExile clips highlights at the tooltip and HUD boundaries. |
 | **My saved build is missing.** | Check **Live** versus **PTR** and the active build in **Builds**. On Linux, reconnect your build after changing between GTK and Qt. [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports) |

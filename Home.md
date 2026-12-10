@@ -7,6 +7,15 @@ OverExile brings the Solved Exile build planner into Path of Exile 2. Compare yo
 3. Open **Builds** in the planner and select or import a build.
 4. Select **Game tree** to see planned allocations over the game.
 
+## New in 0.3.2
+
+- Open **Skills** and **Inventory** together. Both guide buttons stay visible. Select either button to show its guide in the space between the panels. [Find the guide buttons](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game)
+- The **Items guide** opens with **Stash** collapsed. Expand it to scroll through equipped items and spare gear together. [Browse equipment and Stash](https://github.com/badhex/OverExile/wiki/Feature-tour#browse-equipment-and-stash)
+- Hover an item or gem in PoE2 to read its tooltip through either guide. Clicks in the empty areas of the translucent frame reach the game. [Read in-game tooltips](https://github.com/badhex/OverExile/wiki/Feature-tour#read-in-game-tooltips)
+- Browsing a guide keeps fullscreen PoE2 in focus. Click a guide text field to type into it. [Fullscreen and keyboard focus](https://github.com/badhex/OverExile/wiki/Configuration#control-visibility)
+
+Download 0.3.2 for Linux, Windows, or macOS, or select **Check for updates** in the tray. [0.3.2 downloads and release notes](https://github.com/badhex/OverExile/releases/tag/v0.3.2) · [Update an existing installation](https://github.com/badhex/OverExile/wiki/Updates-and-troubleshooting#install-an-update)
+
 ## New in 0.3.1
 
 - Hover a highlighted, unallocated passive in **Game tree** to see how it changes your build. Click the node as usual to allocate it in PoE2. [Read a passive tooltip](https://github.com/badhex/OverExile/wiki/Feature-tour#inspect-an-unallocated-passive)
@@ -14,7 +23,7 @@ OverExile brings the Solved Exile build planner into Path of Exile 2. Compare yo
 - Use the square **Game tree** switch beside **Compare** on Solved Exile’s updated toolbar. The **Items guide** and **Skills guide** buttons open the matching guide, and transparent space passes clicks to PoE2. [Compare gear and gems in game](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game)
 - Open **Config** and select **OverExile** below **Notes**. In a narrow pane, choose it from the section picker. [Find the settings and highlight colors](https://github.com/badhex/OverExile/wiki/Configuration#open-overexile-settings)
 
-Check the **OverExile** version in the planner’s upper-right bar. GitHub publishes the **v0.3.1** downloads after all four platform builds pass verification. [0.3.1 release notes](https://github.com/badhex/OverExile/blob/main/docs/releases/v0.3.1.md) · [0.3.1 build status](https://github.com/badhex/OverExile/actions/runs/48466393580) · [Release downloads](https://github.com/badhex/OverExile/releases)
+[0.3.1 downloads and release notes](https://github.com/badhex/OverExile/releases/tag/v0.3.1)
 
 ## New in 0.3.0
 

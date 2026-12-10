@@ -1,7 +1,7 @@
 **OverExile**
 
 - [Home](https://github.com/badhex/OverExile/wiki/Home)
-  - [New in 0.3.1](https://github.com/badhex/OverExile/wiki/Home#new-in-031)
+  - [New in 0.3.2](https://github.com/badhex/OverExile/wiki/Home#new-in-032)
 - [Installation](https://github.com/badhex/OverExile/wiki/Installation)
 - [Feature tour](https://github.com/badhex/OverExile/wiki/Feature-tour)
   - [Inspect a passive](https://github.com/badhex/OverExile/wiki/Feature-tour#inspect-an-unallocated-passive)

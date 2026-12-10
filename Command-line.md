@@ -6,7 +6,7 @@ Run commands from the extracted release folder. For file paths that contain spac
 | Windows PowerShell | `.\overexile.exe --version` | `.\overexile.exe --help` |
 | macOS | `./OverExile.app/Contents/MacOS/overexile --version` | `./OverExile.app/Contents/MacOS/overexile --help` |
 
-For version 0.3.1, the version command prints `OverExile 0.3.1`. It exits before opening the planner.
+For version 0.3.2, the version command prints `OverExile 0.3.2`. It exits before opening the planner.
 
 ## Examples
 

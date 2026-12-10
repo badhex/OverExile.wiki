@@ -39,6 +39,8 @@ Use Solved Exile’s **Classic** appearance and the **Passives** tab for a click
 
 The overlay normally stays visible over PoE2 after focus moves to another monitor. On KDE Wayland, other applications and the system tray can cover it.
 
+In fullscreen, opening or browsing the **Items guide** or **Skills guide** keeps PoE2 in focus and the desktop dock hidden. To type in a guide, click its text field.
+
 | Desired behavior | Setting |
 | --- | --- |
 | Hide the overlay while you use another application | Launch with `--focus-only`. |
