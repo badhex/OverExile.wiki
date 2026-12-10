@@ -53,9 +53,9 @@ The **Items guide** opens with **Stash** collapsed so the equipment can use the 
 
 ### Compare skill groups
 
-In the level 84 *Plant Druid Perfected* loadout, the **Cast on Critical** group includes **Thunderstorm** and **Bone Cage**. Select **Items guide** on the right to switch back to equipment.
+The Act 4 guide in this example includes **Pounce** and its **Shocking Leap** support gem. Compare the guide with your socketed skills on the left. If **Inventory** is also open, select **Items guide** on the right to switch to equipment.
 
-![The Skills guide showing the build’s gem groups, with the active Skills guide button on the left and Items guide on the right.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/skills-guide-032.png)
+![Full-screen Path of Exile 2 showing socketed skills on the left and the Act 4 Skills guide with Pounce and Tornado in the center.](https://raw.githubusercontent.com/badhex/OverExile/1747788ec53f1e01177ad216b354373df095828f927459f784eb7cac6ab260e5/docs/screenshots/overexile-skills-guide.png)
 
 ### Read in-game tooltips
 
