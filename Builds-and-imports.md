@@ -2,13 +2,15 @@ Open **Builds → Import** in the OverExile desktop app. Choose the method that 
 
 | Starting point | Method |
 | --- | --- |
-| Public PoE2 guide or Path of Building 2 share URL | In 0.3.0, use **Import a guide**. [Guide import support by site](#guide-import-support-by-site) |
+| Public PoE2 guide or Path of Building 2 share URL | Use **Import a guide** (0.3.0 and later). [Guide import support by site](#guide-import-support-by-site) |
 | Mobalytics guide URL on 0.2.2 | Use **Import a Mobalytics guide** to import one variant. |
 | A planner build code | Use **Paste a build**. |
 | A supported build file | Use **File**. |
 | Local builds in another browser profile | Export the library with the bundled browser companion. |
 
-## Import a guide in 0.3.0
+<a name="import-a-guide-in-030"></a>
+
+## Import a guide by URL
 
 1. Open **Builds → Import → Import a guide**.
 2. Paste the public HTTPS link into **Guide URL**. The **?** beside the field lists the supported sites.
@@ -21,6 +23,10 @@ Open **Builds → Import** in the OverExile desktop app. Choose the method that 
 5. Select **Save** in Solved Exile to keep the new build.
 
 Use the build’s loadout selector to switch between imported stages. Open **Notes** for guide text and advice for each stage.
+
+![Plant Druid Perfected with options to import the full guide or the selected Act 1 variant.](https://raw.githubusercontent.com/badhex/OverExile/8b674d9c1535abe776b91e0a7af0e4806e596cdb9b4607f3edf0c386b0e430ce/docs/screenshots/overexile-build-importer.png)
+
+Open the in-game **Items guide** or **Skills guide** to compare the selected stage with your character. [Compare items and skills in game](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game)
 
 ## Guide import support by site
 
@@ -79,7 +85,7 @@ The file contains your saved build codes. Keep it private. The importer preserve
 
 ## Open a saved build
 
-Open **Builds → My builds** and select **Open** beside the build you want. In 0.3.0, the **Library** search stays on **PoE2** and the **PoE1** button is disabled.
+Open **Builds → My builds** and select **Open** beside the build you want. In the PoE2 planner, **Library** search stays on **PoE2**. The **PoE1** button is disabled.
 
 | What you see | What to do |
 | --- | --- |

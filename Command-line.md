@@ -6,6 +6,8 @@ Run commands from the extracted release folder. For file paths that contain spac
 | Windows PowerShell | `.\overexile.exe --version` | `.\overexile.exe --help` |
 | macOS | `./OverExile.app/Contents/MacOS/overexile --version` | `./OverExile.app/Contents/MacOS/overexile --help` |
 
+For version 0.3.1, the version command prints `OverExile 0.3.1`. It exits before opening the planner.
+
 ## Examples
 
 Open the standalone planner on Linux, even while PoE2 is closed.
@@ -32,7 +34,9 @@ Open the PTR planner in a separate local profile on Linux.
 ./overexile --planner-only --planner-realm ptr --data-dir "$HOME/OverExile-PTR"
 ```
 
-## Flags in 0.2.2
+<a name="flags-in-022"></a>
+
+## Launch flags
 
 | Flag | Effect |
 | --- | --- |

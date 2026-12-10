@@ -1,8 +1,13 @@
 ## Open OverExile settings
 
-In **0.2.2** and **0.3.0**, select the **OverExile version button** in the upper-right version bar. It opens **Config → OverExile**. You can also select **OverExile** immediately below **Notes** in the Config sidebar.
+Select the **OverExile** version button in the upper-right bar to open **Config → OverExile**. From **Config**, use the control for your pane width.
 
-In **0.3.0**, the **↻** button beside the version reopens the overlay with the current profile and realm. [Reload the overlay](https://github.com/badhex/OverExile/wiki/Updates-and-troubleshooting#reload-the-overlay)
+| Wide pane | Narrow pane |
+| --- | --- |
+| Select **OverExile** immediately below **Notes** in the sidebar. | Open the **Config section** picker and choose **OverExile** immediately below **Notes**. |
+| ![Config sidebar with OverExile selected below Notes.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/config-index-031.png) | ![Compact Config section picker with OverExile selected.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/config-picker-031.png) |
+
+OverExile highlights the selected entry and its settings card. The **↻** button beside the version reopens the overlay with the current profile and realm. [Reload the overlay](https://github.com/badhex/OverExile/wiki/Updates-and-troubleshooting#reload-the-overlay)
 
 ![OverExile’s selected Config card with four highlight colors and the Show allocated, Reset colors, and Report bug buttons.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/config-card.png)
 
