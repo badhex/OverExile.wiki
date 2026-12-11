@@ -24,7 +24,7 @@ Open **Builds → Import** in the planner for your game. OverExile keeps PoE1 an
 
 Use the build’s loadout selector to switch between imported stages. Open **Notes** for guide text and advice for each stage.
 
-In PoE2, the selected stage also determines which passives and weapon-set assignments OverExile sends to the in-game Build Planner. Select **OverExile** there once. Guides that supply a route only as text keep that advice in **Notes**. [Follow a build in PoE2](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
+In PoE2, the selected stage also determines which passives and weapon-set assignments OverExile sends to the in-game Build Planner. Check **Active Build** if the game was open when you first exported the guide. Guides that supply a route only as text keep that advice in **Notes**. [Follow a build in PoE2](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
 
 In 0.4.1, PoE2 Mobalytics **Conquerors of Wraeclast** guides use the passive tree version Solved Exile expects for both import choices. The screen reports progress while the build opens. If prompted, choose whether to save your current build. If the import fails, read the error before selecting **Dismiss**.
 

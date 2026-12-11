@@ -68,3 +68,5 @@ PoE1 and PoE2 have separate build libraries. In PoE2, **Live** and **PTR** keep 
 OverExile keeps its web profile in the operating system’s local application data directory. Use `--data-dir PATH` to choose another directory. On Linux, the Qt and GTK backends keep separate browser stores.
 
 OverExile writes the selected build and stage to `OverExile.build` in PoE2’s watched `BuildPlanner` directory. Use `--build-planner PATH` to point it at another game installation. If you launch with `--no-native-guide` or OverExile cannot write the file, the desktop overlay draws the planned path using its saved color. [Command line](https://github.com/badhex/OverExile/wiki/Command-line)
+
+PoE2 writes the per-character guide list to `[UI] active_builds` in `poe2_production_Config.ini` when it closes. While waiting for the game, OverExile sets the saved guide for the sole listed character or the one named with `--guide-character "CharacterName"`. PoE2 reads the choice on the next launch. To switch during play, use the in-game **Build Planner**.

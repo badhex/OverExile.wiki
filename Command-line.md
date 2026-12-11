@@ -57,6 +57,7 @@ Open the PoE2 PTR planner in a separate local profile on Linux.
 | `--firefox-profile PATH` | Select a Firefox profile to import. Choose this or `--import-builds` for one launch. |
 | `--reimport` | Refresh local saved builds from Firefox. |
 | `--build-planner PATH` | Write `OverExile.build` to the specified PoE2 BuildPlanner directory. Use the folder watched by the game installation you play. |
+| `--guide-character NAME` | Prepare the saved native guide selection for this PoE2 character. Use this for a new character or to target one of several saved characters. |
 | `--no-native-guide` | Use overlay highlights for planned PoE2 passives and skip native file updates. |
 | `--tree-data PATH` | Supply a pinned PoE2 tree export. OverExile follows the build’s calculated revision, including PoE2 0.5.5 (5) and 1.0 (100). |
 | `--poe1-tree-data PATH` | Use a local copy of the pinned PoE1 passive tree (3.30, revision 330). |
