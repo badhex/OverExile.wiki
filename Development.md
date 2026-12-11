@@ -1,9 +1,9 @@
 ## Build from source
 
-Use Rust 1.90 or newer. Clone the source repository and run the following commands from its root. For a published release, select its Git tag before building. [Source repository](https://github.com/badhex/OverExile) · [Release tags](https://github.com/badhex/OverExile/tags)
+Use Rust 1.90 or newer. To build the published 0.4.1 version, clone its tag and run the build commands from the repository root. [0.4.1 source](https://github.com/badhex/OverExile/tree/v0.4.1)
 
 ```sh
-git clone https://github.com/badhex/OverExile.git
+git clone --branch v0.4.1 https://github.com/badhex/OverExile.git
 cd OverExile
 ```
 
@@ -17,7 +17,7 @@ On Ubuntu, the bootstrap scripts obtain local development packages. Install a C/
 ./scripts/run.sh
 ```
 
-The GTK backend uses GTK 3 and WebKitGTK 4.1. The KDE helper uses Qt 6.8 or newer, WebEngineQuick, WebChannel, LayerShellQt, and KDE GlobalAccel. For exact module and package names, see the [development guide](https://github.com/badhex/OverExile/blob/main/docs/development.md).
+The GTK backend uses GTK 3 and WebKitGTK 4.1. The KDE helper uses Qt 6.8 or newer, WebEngineQuick, WebChannel, LayerShellQt, and KDE GlobalAccel. [0.4.1 development dependencies](https://github.com/badhex/OverExile/blob/v0.4.1/docs/development.md)
 
 ### Windows and macOS
 
@@ -48,7 +48,7 @@ ctest --test-dir target/kde-overlay --output-on-failure
 python3 native/kde-overlay/test_protocol.py
 ```
 
-The development guide also lists the WebKit, compositor, file-picker, guide-import, and sign-in tests. These tests use separate browser profiles and display sessions. [Detailed test procedures](https://github.com/badhex/OverExile/blob/main/docs/development.md#tests)
+The development guide also lists the WebKit, compositor, file-picker, guide-import, and sign-in tests. These tests use separate browser profiles and display sessions. [0.4.1 test procedures](https://github.com/badhex/OverExile/blob/v0.4.1/docs/development.md#tests)
 
 On Linux with Xvfb, GTK 3, and WebKitGTK 4.1 available to Python, run these checks from the repository root.
 
@@ -56,11 +56,15 @@ On Linux with Xvfb, GTK 3, and WebKitGTK 4.1 available to Python, run these chec
 xvfb-run -a /usr/bin/python3 tests/bridge-webkit.py --current-toolbar-only
 xvfb-run -a /usr/bin/python3 tests/bridge-webkit.py --tooltip-only
 xvfb-run -a /usr/bin/python3 tests/bridge-webkit.py --game-guides-only
+xvfb-run -a /usr/bin/python3 tests/bridge-webkit.py --poe1-only
+xvfb-run -a /usr/bin/python3 tests/bridge-webkit.py --mobalytics-only
 ```
 
 The toolbar check covers the square switch, Config section picker, guide buttons, and click-through. The tooltip check covers node matching and confirms that the visible card leaves game input available.
 
 The game-guide check exercises both button locations, switching guides, and showing native game tooltips through the guide. It also checks **Ctrl+K** while both buttons are visible over the passive tree.
+
+The PoE1 checks cover game selection and browser-library transfers. The Mobalytics checks exercise single-variant and full-guide imports, including progress and error messages.
 
 ## How the overlay works
 
@@ -69,7 +73,7 @@ The game-guide check exercises both button locations, switching guides, and show
 | Desktop capture | Read rendered pixels from the game window through operating-system APIs. |
 | Tree matching | Map visible passives to public tree data and compare confirmed allocations with the selected build. |
 | Planner bridge | Read Solved Exile’s selected build and measure the areas where the planner accepts input. |
-| Desktop host | Show the planner and highlights over PoE2. Route clicks in exposed areas to the game. |
-| Native guide | Write the optional `OverExile.build` file in the game’s `BuildPlanner` directory. |
+| Desktop host | Follow the focused game when PoE1 and PoE2 are both open. Show its planner and route clicks in exposed areas to the game. |
+| Native guide | Write the optional `OverExile.build` file in PoE2’s `BuildPlanner` directory. |
 
-The first-run graph download uses pinned public tree data and a SHA-256 integrity check. OverExile uses screen pixels and public metadata for comparison. [GGG passive tree data](https://github.com/grindinggear/poe2-skilltree-export) · [GGG Build Planner format](https://www.pathofexile.com/developer/docs/game#buildplanner)
+The first-run graph download checks the pinned public tree against its SHA-256 digest. The release pins the PoE1 3.30 tree and the PoE2 0.5.5 tree. [PoE1 passive tree data](https://github.com/grindinggear/skilltree-export) · [PoE2 passive tree data](https://github.com/grindinggear/poe2-skilltree-export) · [PoE2 Build Planner format](https://www.pathofexile.com/developer/docs/game#buildplanner)

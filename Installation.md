@@ -1,11 +1,11 @@
-Download the 0.3.2 archive for your computer and its checksum file. Place both files in an empty folder. [0.3.2 release](https://github.com/badhex/OverExile/releases/tag/v0.3.2) · [SHA256SUMS](https://github.com/badhex/OverExile/releases/download/v0.3.2/SHA256SUMS)
+Download the 0.4.1 archive for your computer and its checksum file. Place both files in an empty folder. [0.4.1 release](https://github.com/badhex/OverExile/releases/tag/v0.4.1) · [SHA256SUMS](https://github.com/badhex/OverExile/releases/download/v0.4.1/SHA256SUMS)
 
-| Computer | 0.3.2 archive |
+| Computer | 0.4.1 archive |
 | --- | --- |
-| Linux on an Intel or AMD 64-bit PC | [overexile-v0.3.2-linux-x86_64.tar.gz](https://github.com/badhex/OverExile/releases/download/v0.3.2/overexile-v0.3.2-linux-x86_64.tar.gz) |
-| Windows on an Intel or AMD 64-bit PC | [overexile-v0.3.2-windows-x86_64.zip](https://github.com/badhex/OverExile/releases/download/v0.3.2/overexile-v0.3.2-windows-x86_64.zip) |
-| macOS on Apple silicon | [overexile-v0.3.2-macos-arm64.zip](https://github.com/badhex/OverExile/releases/download/v0.3.2/overexile-v0.3.2-macos-arm64.zip) |
-| macOS on an Intel Mac | [overexile-v0.3.2-macos-x86_64.zip](https://github.com/badhex/OverExile/releases/download/v0.3.2/overexile-v0.3.2-macos-x86_64.zip) |
+| Linux on an Intel or AMD 64-bit PC | [overexile-v0.4.1-linux-x86_64.tar.gz](https://github.com/badhex/OverExile/releases/download/v0.4.1/overexile-v0.4.1-linux-x86_64.tar.gz) |
+| Windows on an Intel or AMD 64-bit PC | [overexile-v0.4.1-windows-x86_64.zip](https://github.com/badhex/OverExile/releases/download/v0.4.1/overexile-v0.4.1-windows-x86_64.zip) |
+| macOS on Apple silicon | [overexile-v0.4.1-macos-arm64.zip](https://github.com/badhex/OverExile/releases/download/v0.4.1/overexile-v0.4.1-macos-arm64.zip) |
+| macOS on an Intel Mac | [overexile-v0.4.1-macos-x86_64.zip](https://github.com/badhex/OverExile/releases/download/v0.4.1/overexile-v0.4.1-macos-x86_64.zip) |
 
 The archives contain the app and its updater. Extract the entire archive into a writable folder dedicated to OverExile. Keep the bundled files together. Each archive includes a platform-specific `RUNTIME.md`.
 
@@ -65,17 +65,19 @@ The macOS build requires macOS 15 or newer. **Apple menu → About This Mac** sh
 4. Open `OverExile.app`. If prompted, allow OverExile under **System Settings → Privacy & Security → Screen & System Audio Recording**.
 5. If macOS requests a restart, quit and reopen OverExile.
 
-The macOS bundle uses ad hoc signing and lacks Apple notarization. The Windows release lacks an Authenticode publisher signature. Windows and macOS gameplay support is experimental. The release notes list the tested platforms. [Release notes](https://github.com/badhex/OverExile/releases)
+The macOS bundle uses ad hoc signing and lacks Apple notarization. The Windows release lacks an Authenticode publisher signature. The project tested gameplay on Linux with KDE. Windows and macOS gameplay support is experimental. [0.4.1 platform test notes](https://github.com/badhex/OverExile/releases/tag/v0.4.1)
 
 ## First launch
 
-1. Start PoE2 in windowed or borderless mode.
-2. Open the game’s passive tree.
+To edit builds in a regular window, launch `--planner-only`. For the live overlay, see how this release uses screen capture, then follow the steps below. [Screen capture and standalone mode](https://github.com/badhex/OverExile/wiki/Home#get-started) · [Command line](https://github.com/badhex/OverExile/wiki/Command-line)
+
+1. Start PoE1 or PoE2 in windowed or borderless mode. If both games are open, focus the one you want to use.
+2. Open the game’s passive tree. OverExile selects **Tree** in the matching Solved Exile planner.
 3. Select a build from **Builds**. For a first build, use **Import**.
 4. For a click-through game tree, choose **Classic** in Solved Exile’s appearance settings and open **Passives**.
 
-The version button in the planner’s upper-right bar shows which OverExile build is running. For this release it reads **OverExile v0.3.2**. For a terminal check, run the version command for your platform from the extracted folder. [Version commands](https://github.com/badhex/OverExile/wiki/Command-line)
+The version button in the planner’s upper-right bar shows which OverExile build is running. For this release it reads **OverExile v0.4.1**. For a terminal check, run the version command for your platform from the extracted folder. [Version commands](https://github.com/badhex/OverExile/wiki/Command-line)
 
-![OverExile v0.3.2 and the adjacent reload button.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/version-032.png)
+![OverExile v0.4.1 and the adjacent reload button.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/version-041.png)
 
-The planner needs an internet connection. OverExile downloads the public passive-tree data on first use. To edit builds with the game closed, use `--planner-only`. [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports) · [Command line](https://github.com/badhex/OverExile/wiki/Command-line)
+The planner needs an internet connection. OverExile downloads the public passive-tree data for the selected game on first use. [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports)

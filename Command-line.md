@@ -6,15 +6,17 @@ Run commands from the extracted release folder. For file paths that contain spac
 | Windows PowerShell | `.\overexile.exe --version` | `.\overexile.exe --help` |
 | macOS | `./OverExile.app/Contents/MacOS/overexile --version` | `./OverExile.app/Contents/MacOS/overexile --help` |
 
-For version 0.3.2, the version command prints `OverExile 0.3.2`. It exits before opening the planner.
+For version 0.4.1, the version command prints `OverExile 0.4.1`. It exits before opening the planner.
 
 ## Examples
 
-Open the standalone planner on Linux, even while PoE2 is closed.
+Open the standalone planner on Linux, Windows, or macOS. This mode skips game screen capture and works with the game closed.
 
 ```sh
 ./overexile --planner-only
 ```
+
+In PowerShell, run `.\overexile.exe --planner-only`. On macOS, run `./OverExile.app/Contents/MacOS/overexile --planner-only` from the folder that contains the app.
 
 Import a saved browser library from PowerShell. Quit any running OverExile session first.
 
@@ -28,7 +30,7 @@ Inspect window detection on macOS while the game is running.
 ./OverExile.app/Contents/MacOS/overexile --inspect
 ```
 
-Open the PTR planner in a separate local profile on Linux.
+Open the PoE2 PTR planner in a separate local profile on Linux.
 
 ```sh
 ./overexile --planner-only --planner-realm ptr --data-dir "$HOME/OverExile-PTR"
@@ -43,19 +45,20 @@ Open the PTR planner in a separate local profile on Linux.
 | `--help`, `-h` | Print the supported launch flags and exit. |
 | `--version`, `-V` | Print the installed app version and exit. |
 | `--planner-only` | Open the full planner in a normal window. |
-| `--focus-only` | Hide the overlay when both PoE2 and OverExile lose focus. |
+| `--focus-only` | Hide the overlay when both the active game and OverExile lose focus. |
 | `--preview` | Use focus-independent visibility. This compatibility flag selects the normal visibility behavior. |
 | `--backend auto`, `--backend qt`, `--backend gtk` | Select the Linux overlay backend. Automatic selection uses the KDE helper on supported KDE Wayland sessions. |
 | `--start-paused` | Start with the overlay paused. Resume it from the tray. |
 | `--no-auto-update` | Disable automatic checks and restarts for this launch. Manual checks remain available. |
-| `--planner-realm live` or `--planner-realm ptr` | Choose the starting Solved Exile realm. |
+| `--planner-realm live` or `--planner-realm ptr` | Choose the starting PoE2 realm. PoE1 uses its own planner. |
 | `--data-dir PATH` | Use this directory for application data and the web profile. |
 | `--import-builds FILE` | Merge one saved browser-companion export. |
 | `--firefox-profile PATH` | Select a Firefox profile to import. Choose this or `--import-builds` for one launch. |
 | `--reimport` | Refresh local saved builds from Firefox. |
 | `--build-planner PATH` | Specify PoE2’s optional native guide directory. |
 | `--no-native-guide` | Skip writing the native guide. Desktop comparison still works. |
-| `--tree-data PATH` | Read public passive-tree metadata from the specified file. |
+| `--tree-data PATH` | Use a local copy of the pinned PoE2 passive tree (0.5.5, revision 5). |
+| `--poe1-tree-data PATH` | Use a local copy of the pinned PoE1 passive tree (3.30, revision 330). |
 | `--inspect` | Report the game target, import count, public graph status, and native guide availability, then exit. |
 | `--capture PATH` | Save a diagnostic image of the detected game window, then exit. Use a PNG filename. |
 

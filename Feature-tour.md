@@ -1,6 +1,6 @@
 ## Compare your character with a build
 
-Open the PoE2 passive tree and select your build in Solved Exile. In **Game tree**, your normal game controls pan, zoom, and allocate passives. The planner’s visible controls accept clicks.
+Open the passive tree in PoE1 or PoE2 and select your build in Solved Exile. If both games are running, focus the one you want. Opening its passive tree selects **Tree** in the matching planner. You can then select another planner tab. In **Game tree**, use the game's controls to pan, zoom, and allocate passives.
 
 ![Live PoE2 passive tree with cyan planned paths, red differences, and Solved Exile’s DPS Node power inspector.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/passive-tree.png)
 
@@ -15,31 +15,40 @@ The cyan paths lead to passives your build still needs. The colored dots and per
 
 ### Where highlights appear
 
-In 0.3.1, highlights follow the edges of the resource globes, flasks, and skill bars. Paths stay visible through the Life, Energy Shield, Mana, and Spirit labels. At the upper right, highlights reach the edges of the passive point counters, weapon-set rows, and search controls.
+In PoE2, highlights follow the edges of the resource globes, flasks, and skill bars. Paths stay visible through the Life, Energy Shield, Mana, and Spirit labels. At the upper right, highlights reach the edges of the passive point counters, weapon-set rows, and search controls.
 
 OverExile leaves uncertain positions unmarked. A tooltip or an open panel can cover part of the tree. The comparison uses the exposed area.
+
+In PoE1, the overlay recognizes allocated mastery icons. Passives added by equipped cluster jewels have no fixed location on the public base tree.
+
+### PoE2 paths and tree recognition
+
+- If a planned passive needs a point, its path can reach a visible planned neighbor inside the **Controlled Metamorphosis Diamond** radius, even when the jewel obscures that neighbor’s allocation.
+- Around **Cooked**, **Throatseeker**, and **Efficient Casting**, red marks follow verified allocated connections through the bright background. The copper pulse on an available passive no longer produces a false red mark.
+- The overlay can recognize the tree from the **Passive Skills** title when a tooltip covers the **Weapon Set** controls. The controls can also identify the tree when the title is hidden.
 
 ## Inspect an unallocated passive
 
 1. Select your build in Solved Exile.
-2. In PoE2, open **Passives** and switch to **Game tree**.
-3. With PoE2 in focus, hover an unallocated passive highlighted by your build or a tree search.
-4. To allocate the passive, click the node in PoE2 as usual.
+2. Open the game's passive tree and switch to **Game tree**.
+3. With the game in focus, hover an unallocated passive in your selected build.
+4. To allocate the passive, click it in the game as usual.
 
-When OverExile matches the passive, Solved Exile’s tooltip shows its effect on your build. **This node** shows the change from the passive alone. If the card shows **With the path**, that estimate includes the points needed to reach the passive. If OverExile cannot match the node, PoE2’s own tooltip stays visible.
+When OverExile matches the passive, Solved Exile’s tooltip shows its effect on your build. **This node** shows the change from the passive alone. If the card shows **With the path**, that estimate includes the points needed to reach the passive. If OverExile cannot match the node, the game’s own tooltip stays visible. You can choose which passives show planner tooltips separately for each game. [Choose passive tooltips](https://github.com/badhex/OverExile/wiki/Configuration#choose-passive-tooltips)
 
 ![Attack Speed tooltip comparing the effect of the single passive with the effect of its three-point path.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/passive-node-card-031.png)
 
 ## Compare items and skills in game
 
-Select a build in Solved Exile. In PoE2’s mouse-and-keyboard layout, open **Inventory**, **Skills**, or both.
+Select a build in Solved Exile. Use the mouse-and-keyboard layout and open the panel for your game.
 
-| In-game panel | Where to open the guide | What you can compare |
+| Game and panel | Where to open the guide | What you can compare |
 | --- | --- | --- |
-| **Inventory** | Select **Items guide** just below the gold total, at the panel’s left edge. | Equipped gear and spare items in the build’s Stash |
-| **Skills** | Select **Skills guide** at the panel’s lower-right edge, level with the Items guide button. | Your socketed gems and the build’s skill and support gems |
+| PoE1 **Inventory** (default **I**) | At the lower-left edge, select **Items guide** for gear or **Skills guide** directly below it for gems. | Your equipment and its socketed gems alongside the build |
+| PoE2 **Inventory** | Select **Items guide** just below the gold total, at the panel’s left edge. | Equipped gear and spare items in the build’s Stash |
+| PoE2 **Skills** | Select **Skills guide** at the panel’s lower-right edge, level with the Items guide button. | Your socketed gems and the build’s skill and support gems |
 
-When both panels are open, their buttons stay visible. The active guide fits between the panels in a narrow, square-cornered frame. Select the other button to switch guides. Select the active button again to close the guide.
+In PoE2, open both panels to keep both buttons visible and place the active guide between them. In 0.4.1 the buttons keep their **Items guide** and **Skills guide** labels while a guide is open. Select the other button to switch guides. Select the active button again to close the guide.
 
 Select a guide item or gem to inspect it. Click an empty area of the translucent frame to interact with PoE2. If only the guide buttons are visible over the passive tree, **Ctrl+K** still opens planner search.
 
@@ -71,10 +80,10 @@ Select the switch again to return to the game tree. The game keeps its camera po
 
 ## Find a passive or compare its effect
 
-- Enter a name or stat in **Search nodes** to highlight tree matches.
+- Enter a name or stat in **Search nodes** to highlight tree matches. In PoE1 the search moves to the right edge when you collapse the sidebar. In PoE2 it leaves room for the game’s controls.
 - Open **Node power** and choose **DPS**, **Defence**, or **Both** to see Solved Exile’s calculation.
 - Press **Ctrl+K** for the planner search palette while the expanded overlay or game has focus.
 
 ## Bring in a guide
 
-Open **Builds → Import → Import a guide**. Paste a public PoE2 guide URL and select **Load guide**. You can keep all published stages in one build or import a single variant. The **?** beside **Guide URL** lists supported sites. [Import instructions and support by site](https://github.com/badhex/OverExile/wiki/Builds-and-imports#guide-import-support-by-site)
+Open **Builds → Import → Import a guide**. Paste a public guide or Path of Building share for the active game and select **Load guide**. You can keep all published stages in one build or import a single variant. The **?** beside **Guide URL** lists supported sites for that game. [Import instructions and support by site](https://github.com/badhex/OverExile/wiki/Builds-and-imports#guide-import-support-by-site)

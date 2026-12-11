@@ -1,11 +1,25 @@
-OverExile brings the Solved Exile build planner into Path of Exile 2. Compare your character with a build in the game, or edit the build in the standalone planner.
+OverExile 0.4.1 brings the Solved Exile build planner to Path of Exile 1 (PoE1) and Path of Exile 2 (PoE2). Each game has its own planner and build library. [Download 0.4.1](https://github.com/badhex/OverExile/releases/tag/v0.4.1)
 
 ## Get started
 
 1. [Install OverExile for your platform](https://github.com/badhex/OverExile/wiki/Installation).
-2. Start OverExile and open your passive tree in PoE2.
-3. Open **Builds** in the planner and select or import a build.
-4. Select **Game tree** to see planned allocations over the game.
+2. To edit a build in a normal window, start OverExile with `--planner-only`. For the live overlay, start the game and OverExile. If both games are open, focus the one you want.
+3. Open **Builds** in the matching planner and select or import a build.
+4. In live mode, open the game's passive tree. OverExile selects **Tree** in the planner. **Game tree** shows planned allocations over the game.
+
+The 0.4.1 live overlay repeatedly reads game pixels to track the tree and detect open panels. Grinding Gear Games’ published overlay rules limit screen reads to one per manual keypress. The standalone planner skips game capture. [GGG third-party policy](https://www.pathofexile.com/developer/docs) · [0.4.1 capture code](https://github.com/badhex/OverExile/blob/v0.4.1/src/desktop.rs#L847) · [Standalone planner commands](https://github.com/badhex/OverExile/wiki/Command-line#examples)
+
+## New in 0.4.1
+
+- In PoE2, planned paths can cross the **Controlled Metamorphosis Diamond** radius. Red marks follow allocated connections through bright clusters. The overlay stays open when a tooltip covers the **Weapon Set** controls and the **Passive Skills** title remains visible. [PoE2 passive-tree changes](https://github.com/badhex/OverExile/wiki/Feature-tour#poe2-paths-and-tree-recognition)
+- Import a Mobalytics **Conquerors of Wraeclast** guide as one build with all its stages or as a single variant. Both use the passive tree version Solved Exile expects. The importer shows progress and keeps errors visible. [Import a guide](https://github.com/badhex/OverExile/wiki/Builds-and-imports#import-a-guide-by-url)
+- The **Items guide** and **Skills guide** buttons keep their labels when a guide is open. [Guide locations and full-screen examples](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game)
+
+For an existing installation, use **Check for updates** in the tray. [Install an update](https://github.com/badhex/OverExile/wiki/Updates-and-troubleshooting#install-an-update)
+
+## New in 0.4.0
+
+Version 0.4.0 added PoE1 support, including mastery highlights, gear and gem guides in **Inventory**, and PoE1 Path of Building imports. It also added four passive-tooltip settings per game and an update indicator beside the version button. [Tooltip settings](https://github.com/badhex/OverExile/wiki/Configuration#choose-passive-tooltips) · [0.4.0 release notes](https://github.com/badhex/OverExile/releases/tag/v0.4.0)
 
 ## New in 0.3.2
 
@@ -14,7 +28,7 @@ OverExile brings the Solved Exile build planner into Path of Exile 2. Compare yo
 - Hover an item or gem in PoE2 to read its tooltip through either guide. Clicks in the empty areas of the translucent frame reach the game. [Read in-game tooltips](https://github.com/badhex/OverExile/wiki/Feature-tour#read-in-game-tooltips)
 - Browsing a guide keeps fullscreen PoE2 in focus. Click a guide text field to type into it. [Fullscreen and keyboard focus](https://github.com/badhex/OverExile/wiki/Configuration#control-visibility)
 
-Download 0.3.2 for Linux, Windows, or macOS, or select **Check for updates** in the tray. [0.3.2 downloads and release notes](https://github.com/badhex/OverExile/releases/tag/v0.3.2) · [Update an existing installation](https://github.com/badhex/OverExile/wiki/Updates-and-troubleshooting#install-an-update)
+[0.3.2 downloads and release notes](https://github.com/badhex/OverExile/releases/tag/v0.3.2)
 
 ## New in 0.3.1
 

@@ -1,8 +1,8 @@
-Open **Builds → Import** in the OverExile desktop app. Choose the method that matches your source.
+Open **Builds → Import** in the planner for your game. OverExile keeps PoE1 and PoE2 builds in separate libraries.
 
 | Starting point | Method |
 | --- | --- |
-| Public PoE2 guide or Path of Building 2 share URL | Use **Import a guide** (0.3.0 and later). [Guide import support by site](#guide-import-support-by-site) |
+| Public build guide or Path of Building share for the active game | Use **Import a guide**. [Guide import support by site](#guide-import-support-by-site) |
 | Mobalytics guide URL on 0.2.2 | Use **Import a Mobalytics guide** to import one variant. |
 | A planner build code | Use **Paste a build**. |
 | A supported build file | Use **File**. |
@@ -13,7 +13,7 @@ Open **Builds → Import** in the OverExile desktop app. Choose the method that 
 ## Import a guide by URL
 
 1. Open **Builds → Import → Import a guide**.
-2. Paste the public HTTPS link into **Guide URL**. The **?** beside the field lists the supported sites.
+2. Paste the public HTTPS link into **Guide URL**. The **?** beside the field lists the supported sites for the active game.
 3. Select **Load guide**.
 4. Choose what to import.
 
@@ -24,11 +24,26 @@ Open **Builds → Import** in the OverExile desktop app. Choose the method that 
 
 Use the build’s loadout selector to switch between imported stages. Open **Notes** for guide text and advice for each stage.
 
+In 0.4.1, PoE2 Mobalytics **Conquerors of Wraeclast** guides use the passive tree version Solved Exile expects for both import choices. The screen reports progress while the build opens. If prompted, choose whether to save your current build. If the import fails, read the error before selecting **Dismiss**.
+
 ![Plant Druid Perfected with options to import the full guide or the selected Act 1 variant.](https://raw.githubusercontent.com/badhex/OverExile/8b674d9c1535abe776b91e0a7af0e4806e596cdb9b4607f3edf0c386b0e430ce/docs/screenshots/overexile-build-importer.png)
 
 Open the in-game **Items guide** or **Skills guide** to compare the selected stage with your character. [Compare items and skills in game](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game)
 
 ## Guide import support by site
+
+### Path of Exile 1 sources
+
+| Source | Accepted link |
+| --- | --- |
+| **pobb.in** | A public Path of Building share for PoE1. |
+| **poe.ninja** | A PoE1 Path of Building share under `/pob/`. |
+| **PoE Vault** | An individual PoE1 guide article that links to a supported public Path of Building share. |
+| **PoEBuilds.cc** | An individual PoE1 guide with a supported Path of Building share. |
+
+A full PoE1 import keeps the stages, equipment sets, skill groups, and notes supplied by the author.
+
+### Path of Exile 2 sources
 
 **Yes** means the importer reads the data the author supplies. **Linked** means the data comes from a supported build linked on the page. **No** marks an unsupported field or source.
 
@@ -43,7 +58,7 @@ Open the in-game **Items guide** or **Skills guide** to compare the selected sta
 | **pobb.in**, individual Path of Building 2 share | Existing loadouts in the export | Yes | Yes | Yes | Notes in the export |
 | **poe.ninja**, `/poe2/pob/…` share | Existing loadouts in the export | Yes | Yes | Yes | Notes in the export |
 | **Maxroll**, `/poe2/pob/…` share | Existing loadouts in the export | Yes | Yes | Yes | Notes in the export |
-| PoE1 builds, sign-in-only pages, build directories, standalone video URLs, or sites outside this table | No | No | No | No | No |
+| Sign-in-only pages, build directories, standalone video URLs, or sites outside this table | No | No | No | No | No |
 
 For a PoE2 Vault build, open **Notes** to follow the suggested route. The imported build starts with an empty passive tree.
 
@@ -72,7 +87,7 @@ OverExile can import a Firefox local build library on first launch. For another 
 1. Find `browser-import` in the extracted OverExile release.
 2. In a Chromium-based browser, open the extensions page. Enable **Developer mode**, then choose **Load unpacked** and select `browser-import`.
 3. In Firefox, use **about:debugging → This Firefox → Load Temporary Add-on** and select `browser-import/manifest.json` instead.
-4. Open Solved Exile in the browser profile that contains your builds. Save the builds in its local library. [Solved Exile PoE2](https://app.solvedexile.com/poe2)
+4. Open the matching Solved Exile planner in the browser profile that contains your builds. Save the builds in its local library. [PoE1 planner](https://app.solvedexile.com/poe1) · [PoE2 planner](https://app.solvedexile.com/poe2)
 5. Open the **OverExile Local Build Export** extension. Select **Prepare build export**, then **Save build file**.
 6. Save your work in OverExile and quit it from the tray.
 7. Start OverExile with the exported file. On Linux, run the following from the extracted release folder.
@@ -81,11 +96,13 @@ OverExile can import a Firefox local build library on first launch. For another 
 ./overexile --import-builds "$HOME/Downloads/overexile-local-builds.json"
 ```
 
-The file contains your saved build codes. Keep it private. The importer preserves newer saved copies and the current selection. An export can contain up to 1,024 builds and 2 MiB of merged library data. [Browser companion instructions and platform examples](https://github.com/badhex/OverExile/blob/main/browser-import/README.md)
+The file contains your saved build codes for the selected game. Keep it private. The importer preserves newer saved copies and the current selection. The merged library can contain up to 1,024 builds and 2 MiB of data. [Browser companion instructions and platform examples](https://github.com/badhex/OverExile/blob/v0.4.1/browser-import/README.md)
+
+If OverExile reports that the export belongs to the other game, focus the game that matches the export and run the command again. With both games closed, OverExile uses the game recorded in the export.
 
 ## Open a saved build
 
-Open **Builds → My builds** and select **Open** beside the build you want. In the PoE2 planner, **Library** search stays on **PoE2**. The **PoE1** button is disabled.
+Open **Builds → My builds** and select **Open** beside the build you want. **Library** search follows the active game. To access the other library in the overlay, focus that game. The realm choices below apply to PoE2.
 
 | What you see | What to do |
 | --- | --- |
