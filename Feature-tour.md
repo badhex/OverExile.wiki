@@ -20,6 +20,8 @@ The colored dots and percentage labels show the selected **Node power** calculat
 2. Open **Passive Skills**. Select the **Build Planner** button at the upper left. If **Active Build** already shows **OverExile**, you’re ready. Otherwise, choose **OverExile** from the list. Its description names your current Solved Exile build.
 3. Return to the tree to see which nodes to take. When you switch builds or stages in Solved Exile, the game reloads the same `OverExile.build` file with the new passives and weapon-set assignments. [GGG’s Build Planner documentation](https://www.pathofexile.com/developer/docs/game#buildplanner)
 
+PoE2 exposes the initial **Active Build** choice in game. In a live Proton test, switching to **None** and back to **OverExile** produced no writes to the game’s local settings or save folders.
+
 In PoE1, choose **Needs allocation (PoE1 only)** in Config to change the planned-path color. Off-build warnings, optional matching allocations, search rings, and Node power are available in both games. [Highlight colors](https://github.com/badhex/OverExile/wiki/Configuration#change-the-highlight-colors)
 
 ### Where highlights appear
