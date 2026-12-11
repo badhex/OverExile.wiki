@@ -1,9 +1,9 @@
 ## Build from source
 
-Use Rust 1.90 or newer. To build the published 0.4.1 version, clone its tag and run the build commands from the repository root. [0.4.1 source](https://github.com/badhex/OverExile/tree/v0.4.1)
+Use Rust 1.90 or newer. Clone the repository and run the build commands from its root. To reproduce a published build, check out the matching release tag first. [Source repository](https://github.com/badhex/OverExile) · [Published tags and downloads](https://github.com/badhex/OverExile/releases)
 
 ```sh
-git clone --branch v0.4.1 https://github.com/badhex/OverExile.git
+git clone https://github.com/badhex/OverExile.git
 cd OverExile
 ```
 
@@ -17,7 +17,7 @@ On Ubuntu, the bootstrap scripts obtain local development packages. Install a C/
 ./scripts/run.sh
 ```
 
-The GTK backend uses GTK 3 and WebKitGTK 4.1. The KDE helper uses Qt 6.8 or newer, WebEngineQuick, WebChannel, LayerShellQt, and KDE GlobalAccel. [0.4.1 development dependencies](https://github.com/badhex/OverExile/blob/v0.4.1/docs/development.md)
+The GTK backend uses GTK 3 and WebKitGTK 4.1. The KDE helper uses Qt 6.8 or newer, WebEngineQuick, WebChannel, LayerShellQt, and KDE GlobalAccel. [Development dependencies](https://github.com/badhex/OverExile/blob/main/docs/development.md)
 
 ### Windows and macOS
 
@@ -48,7 +48,7 @@ ctest --test-dir target/kde-overlay --output-on-failure
 python3 native/kde-overlay/test_protocol.py
 ```
 
-The development guide also lists the WebKit, compositor, file-picker, guide-import, and sign-in tests. These tests use separate browser profiles and display sessions. [0.4.1 test procedures](https://github.com/badhex/OverExile/blob/v0.4.1/docs/development.md#tests)
+The development guide also lists the WebKit, compositor, file-picker, guide-import, and sign-in tests. These tests use separate browser profiles and display sessions. [Test procedures](https://github.com/badhex/OverExile/blob/main/docs/development.md#tests)
 
 On Linux with Xvfb, GTK 3, and WebKitGTK 4.1 available to Python, run these checks from the repository root.
 
@@ -74,6 +74,6 @@ The PoE1 checks cover game selection and browser-library transfers. The Mobalyti
 | Tree matching | Map visible passives to public tree data and compare confirmed allocations with the selected build. |
 | Planner bridge | Read Solved Exile’s selected build and measure the areas where the planner accepts input. |
 | Desktop host | Follow the focused game when PoE1 and PoE2 are both open. Show its planner and route clicks in exposed areas to the game. |
-| Native guide | Write the optional `OverExile.build` file in PoE2’s `BuildPlanner` directory. |
+| Native guide | Atomically update the owned `OverExile.build` file in PoE2’s watched directory when the active build or stage changes. A successful export hands planned-passive highlights to the game. The desktop renderer continues to draw off-build allocations, search matches, and Node power. |
 
-The first-run graph download checks the pinned public tree against its SHA-256 digest. The release pins the PoE1 3.30 tree and the PoE2 0.5.5 tree. [PoE1 passive tree data](https://github.com/grindinggear/skilltree-export) · [PoE2 passive tree data](https://github.com/grindinggear/poe2-skilltree-export) · [PoE2 Build Planner format](https://www.pathofexile.com/developer/docs/game#buildplanner)
+OverExile verifies each downloaded public tree against its pinned SHA-256 digest. Version 0.4.5 supports PoE1 3.30 (revision 330) and PoE2 0.5.5 and 1.0 (revisions 5 and 100). It follows the active Solved Exile calculation, including converted and unsaved builds. [PoE1 passive tree data](https://github.com/grindinggear/skilltree-export) · [PoE2 passive tree data](https://github.com/grindinggear/poe2-skilltree-export) · [PoE2 Build Planner format](https://www.pathofexile.com/developer/docs/game#buildplanner)

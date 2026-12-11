@@ -24,11 +24,19 @@ Open **Builds → Import** in the planner for your game. OverExile keeps PoE1 an
 
 Use the build’s loadout selector to switch between imported stages. Open **Notes** for guide text and advice for each stage.
 
+In PoE2, the selected stage also determines which passives and weapon-set assignments OverExile sends to the in-game Build Planner. Select **OverExile** there once. Guides that supply a route only as text keep that advice in **Notes**. [Follow a build in PoE2](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
+
 In 0.4.1, PoE2 Mobalytics **Conquerors of Wraeclast** guides use the passive tree version Solved Exile expects for both import choices. The screen reports progress while the build opens. If prompted, choose whether to save your current build. If the import fails, read the error before selecting **Dismiss**.
 
 ![Plant Druid Perfected with options to import the full guide or the selected Act 1 variant.](https://raw.githubusercontent.com/badhex/OverExile/8b674d9c1535abe776b91e0a7af0e4806e596cdb9b4607f3edf0c386b0e430ce/docs/screenshots/overexile-build-importer.png)
 
 Open the in-game **Items guide** or **Skills guide** to compare the selected stage with your character. [Compare items and skills in game](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game)
+
+## Track guide updates
+
+OverExile tracks one guide per saved build. Put its supported URL alone on the first line of **Notes**, or use **Track guide** beside **+ New**. A guide imported by URL already has that line.
+
+The default check interval is 15 minutes while OverExile is running. To change it or select **Check now**, open **Config → OverExile → Build guide updates**. When the source changes, select **Update guide** beside **+ New**. The update keeps the saved build’s identity, loads the publisher’s new notes, and restores the URL on the first line. Full-guide imports follow all stages. A single-variant import follows that variant in the profile where you imported it.
 
 ## Guide import support by site
 
@@ -96,7 +104,7 @@ OverExile can import a Firefox local build library on first launch. For another 
 ./overexile --import-builds "$HOME/Downloads/overexile-local-builds.json"
 ```
 
-The file contains your saved build codes for the selected game. Keep it private. The importer preserves newer saved copies and the current selection. The merged library can contain up to 1,024 builds and 2 MiB of data. [Browser companion instructions and platform examples](https://github.com/badhex/OverExile/blob/v0.4.1/browser-import/README.md)
+The file contains your saved build codes for the selected game. Keep it private. The importer preserves newer saved copies and the current selection. The merged library can contain up to 1,024 builds and 2 MiB of data. [Browser companion instructions and platform examples](https://github.com/badhex/OverExile/blob/main/browser-import/README.md)
 
 If OverExile reports that the export belongs to the other game, focus the game that matches the export and run the command again. With both games closed, OverExile uses the game recorded in the export.
 

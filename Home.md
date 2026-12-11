@@ -1,11 +1,25 @@
-OverExile 0.4.1 brings the Solved Exile build planner to Path of Exile 1 (PoE1) and Path of Exile 2 (PoE2). Each game has its own planner and build library. [Download 0.4.1](https://github.com/badhex/OverExile/releases/tag/v0.4.1)
+OverExile brings the Solved Exile build planner into Path of Exile 1 (PoE1) and Path of Exile 2 (PoE2). Each game has its own planner and build library. This wiki covers version 0.4.5. [Download the latest published release](https://github.com/badhex/OverExile/releases/latest)
 
 ## Get started
 
 1. [Install OverExile for your platform](https://github.com/badhex/OverExile/wiki/Installation).
 2. Start OverExile with `--planner-only` to open the planner without live screen capture. For the live overlay, start the game and OverExile. If both games are open, focus the one you want.
 3. Open **Builds** in the matching planner and select or import a build.
-4. In live mode, open the game's passive tree. OverExile selects **Tree** in the planner. **Game tree** shows planned allocations over the game.
+4. Open the game’s passive tree and choose **Game tree**. In PoE1, OverExile draws the planned path. In PoE2, check that **Build Planner → Active Build** shows **OverExile** to see the passives to take.
+
+## New in 0.4.5
+
+- Your PoE2 character can follow the build and stage selected in Solved Exile through a single native guide, **OverExile**. Switching stages updates the file, including weapon-set assignments. [Follow a build in PoE2](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
+- **Needs allocation (PoE1 only)** identifies the planned-path color in Config. OverExile can show off-build allocations, matching allocations, search results, and Node power in both games. [Highlight colors](https://github.com/badhex/OverExile/wiki/Configuration#change-the-highlight-colors)
+- OverExile recognizes the early PoE2 tree with both Weapon Set rows visible before the Ascendancy Points row appears. [Tree recognition](https://github.com/badhex/OverExile/wiki/Feature-tour#poe2-paths-and-tree-recognition)
+
+## Recent releases
+
+| Version | What changed |
+| --- | --- |
+| 0.4.4 | Open the Skills guide beside Gemcutting. Skill groups stack vertically, and long names wrap. The game tree follows converted and unsaved builds. [Release notes](https://github.com/badhex/OverExile/releases/tag/v0.4.4) |
+| 0.4.3 | `--safe` refreshes overlays on key or mouse-button release. On KDE Wayland, the app waits in the tray when displays disconnect. [Release notes](https://github.com/badhex/OverExile/releases/tag/v0.4.3) |
+| 0.4.2 | Track one source guide per saved build and apply updates from the planner toolbar. [Guide updates](https://github.com/badhex/OverExile/wiki/Builds-and-imports#track-guide-updates) |
 
 ## New in 0.4.1
 

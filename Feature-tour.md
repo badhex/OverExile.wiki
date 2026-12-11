@@ -2,16 +2,25 @@
 
 Open the passive tree in PoE1 or PoE2 and select your build in Solved Exile. If both games are running, focus the one you want. Opening its passive tree selects **Tree** in the matching planner. You can then select another planner tab. In **Game tree**, use the game's controls to pan, zoom, and allocate passives.
 
-![Live PoE2 passive tree with cyan planned paths, red differences, and Solved Exile’s DPS Node power inspector.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/passive-tree.png)
+![PoE2 with the optional cyan path overlay, red differences, and Solved Exile’s DPS Node power inspector.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/passive-tree.png)
 
-The cyan paths lead to passives your build still needs. The colored dots and percentage labels show the selected **Node power** calculation.
+The colored dots and percentage labels show the selected **Node power** calculation.
 
 | Default mark | What it tells you |
 | --- | --- |
-| Cyan node or path | The selected build calls for this allocation. |
+| PoE2 Build Planner highlight | PoE2 marks a passive in the selected build or stage. |
+| Cyan node or path | OverExile draws a planned passive or connection in PoE1, or with the optional PoE2 fallback. |
 | Red node or path | OverExile detected an allocation outside the selected build. |
 | Muted cyan | The allocation matches the build. Enable **Show allocated** to see it. |
 | Coral ring | The passive matches your tree search. |
+
+### Follow a build in PoE2
+
+1. In Solved Exile, open your build and choose the stage you want to follow.
+2. Open **Passive Skills**. Select the **Build Planner** button at the upper left. If **Active Build** already shows **OverExile**, you’re ready. Otherwise, choose **OverExile** from the list. Its description names your current Solved Exile build.
+3. Return to the tree to see which nodes to take. When you switch builds or stages in Solved Exile, the game reloads the same `OverExile.build` file with the new passives and weapon-set assignments. [GGG’s Build Planner documentation](https://www.pathofexile.com/developer/docs/game#buildplanner)
+
+In PoE1, choose **Needs allocation (PoE1 only)** in Config to change the planned-path color. Off-build warnings, optional matching allocations, search rings, and Node power are available in both games. [Highlight colors](https://github.com/badhex/OverExile/wiki/Configuration#change-the-highlight-colors)
 
 ### Where highlights appear
 
@@ -23,9 +32,10 @@ In PoE1, the overlay recognizes allocated mastery icons. Passives added by equip
 
 ### PoE2 paths and tree recognition
 
-- If a planned passive needs a point, its path can reach a visible planned neighbor inside the **Controlled Metamorphosis Diamond** radius, even when the jewel obscures that neighbor’s allocation.
+- When OverExile draws the planned path in fallback mode, a connection can reach a visible planned neighbor inside the **Controlled Metamorphosis Diamond** radius.
 - Around **Cooked**, **Throatseeker**, and **Efficient Casting**, red marks follow verified allocated connections through the bright background. The copper pulse on an available passive no longer produces a false red mark.
 - The overlay can recognize the tree from the **Passive Skills** title when a tooltip covers the **Weapon Set** controls. The controls can also identify the tree when the title is hidden.
+- The early-game layout with Skill Points, both Weapon Set rows, and Search also supports the overlay before the Ascendancy Points row appears.
 
 ## Inspect an unallocated passive
 
@@ -47,6 +57,7 @@ Select a build in Solved Exile. Use the mouse-and-keyboard layout and open the p
 | PoE1 **Inventory** (default **I**) | At the lower-left edge, select **Items guide** for gear or **Skills guide** directly below it for gems. | Your equipment and its socketed gems alongside the build |
 | PoE2 **Inventory** | Select **Items guide** just below the gold total, at the panel’s left edge. | Equipped gear and spare items in the build’s Stash |
 | PoE2 **Skills** | Select **Skills guide** at the panel’s lower-right edge, level with the Items guide button. | Your socketed gems and the build’s skill and support gems |
+| PoE2 **Gemcutting** | Select **Skills guide** to the right of the gem search box at the bottom. | The active stage’s gems while choosing a gem to cut |
 
 In PoE2, open both panels to keep both buttons visible and place the active guide between them. In 0.4.1 the buttons keep their **Items guide** and **Skills guide** labels while a guide is open. Select the other button to switch guides. Select the active button again to close the guide.
 
@@ -61,6 +72,8 @@ The **Items guide** opens with **Stash** collapsed so the equipment can use the 
 ![Full-screen Path of Exile 2 with the Act 1 Items guide open, Stash collapsed, and the character’s inventory visible on the right.](https://raw.githubusercontent.com/badhex/OverExile/22591983d1d5349f03bec731d1be881b2f06873665a119ab66357e2e3ad0076d/docs/screenshots/overexile-items-guide.png)
 
 ### Compare skill groups
+
+In **Skills** and **Gemcutting**, scroll down to see each skill group in planner order. Long group names wrap. The guide opens beside the centered Gemcutting window on the side with more room.
 
 The Act 4 guide in this example includes **Pounce** and its **Shocking Leap** support gem. Compare the guide with your socketed skills on the left. If **Inventory** is also open, select **Items guide** on the right to switch to equipment.
 

@@ -1,11 +1,11 @@
-Download the 0.4.1 archive for your computer and its checksum file. Place both files in an empty folder. [0.4.1 release](https://github.com/badhex/OverExile/releases/tag/v0.4.1) · [SHA256SUMS](https://github.com/badhex/OverExile/releases/download/v0.4.1/SHA256SUMS)
+Download your platform’s archive and `SHA256SUMS` from the same published release. Place both files in an empty folder. [Latest published release](https://github.com/badhex/OverExile/releases/latest) · [Latest checksums](https://github.com/badhex/OverExile/releases/latest/download/SHA256SUMS)
 
-| Computer | 0.4.1 archive |
+| Computer | Archive filename ending |
 | --- | --- |
-| Linux on an Intel or AMD 64-bit PC | [overexile-v0.4.1-linux-x86_64.tar.gz](https://github.com/badhex/OverExile/releases/download/v0.4.1/overexile-v0.4.1-linux-x86_64.tar.gz) |
-| Windows on an Intel or AMD 64-bit PC | [overexile-v0.4.1-windows-x86_64.zip](https://github.com/badhex/OverExile/releases/download/v0.4.1/overexile-v0.4.1-windows-x86_64.zip) |
-| macOS on Apple silicon | [overexile-v0.4.1-macos-arm64.zip](https://github.com/badhex/OverExile/releases/download/v0.4.1/overexile-v0.4.1-macos-arm64.zip) |
-| macOS on an Intel Mac | [overexile-v0.4.1-macos-x86_64.zip](https://github.com/badhex/OverExile/releases/download/v0.4.1/overexile-v0.4.1-macos-x86_64.zip) |
+| Linux on an Intel or AMD 64-bit PC | `-linux-x86_64.tar.gz` |
+| Windows on an Intel or AMD 64-bit PC | `-windows-x86_64.zip` |
+| macOS on Apple silicon | `-macos-arm64.zip` |
+| macOS on an Intel Mac | `-macos-x86_64.zip` |
 
 The archives contain the app and its updater. Extract the entire archive into a writable folder dedicated to OverExile. Keep the bundled files together. Each archive includes a platform-specific `RUNTIME.md`.
 
@@ -65,7 +65,7 @@ The macOS build requires macOS 15 or newer. **Apple menu → About This Mac** sh
 4. Open `OverExile.app`. If prompted, allow OverExile under **System Settings → Privacy & Security → Screen & System Audio Recording**.
 5. If macOS requests a restart, quit and reopen OverExile.
 
-The macOS bundle uses ad hoc signing and lacks Apple notarization. The Windows release lacks an Authenticode publisher signature. The project tested gameplay on Linux with KDE. Windows and macOS gameplay support is experimental. [0.4.1 platform test notes](https://github.com/badhex/OverExile/releases/tag/v0.4.1)
+The macOS bundle uses ad hoc signing and lacks Apple notarization. The Windows release lacks an Authenticode publisher signature. The project tested gameplay on Linux with KDE. Windows and macOS gameplay support is experimental. [Platform test notes for the latest release](https://github.com/badhex/OverExile/releases/latest)
 
 ## First launch
 
@@ -75,9 +75,10 @@ To edit builds without live screen capture, start OverExile with `--planner-only
 2. Open the game’s passive tree. OverExile selects **Tree** in the matching Solved Exile planner.
 3. Select a build from **Builds**. For a first build, use **Import**.
 4. For a click-through game tree, choose **Classic** in Solved Exile’s appearance settings and open **Passives**.
+5. With OverExile 0.4.5 in PoE2, check that **Passive Skills → Build Planner → Active Build** shows **OverExile**. Future build and stage changes in Solved Exile update this guide automatically. [Passive guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
 
-The version button in the planner’s upper-right bar shows which OverExile build is running. For this release it reads **OverExile v0.4.1**. For a terminal check, run the version command for your platform from the extracted folder. [Version commands](https://github.com/badhex/OverExile/wiki/Command-line)
+The button in the planner’s upper-right bar shows the running version. For a terminal check, run the version command from the extracted folder. [Version commands](https://github.com/badhex/OverExile/wiki/Command-line)
 
-![OverExile v0.4.1 and the adjacent reload button.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/version-041.png)
+![OverExile v0.4.5 and the adjacent reload button.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/version-045.png)
 
 The planner needs an internet connection. OverExile downloads the public passive-tree data for the selected game on first use. [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports)

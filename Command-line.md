@@ -6,7 +6,7 @@ Run commands from the extracted release folder. For file paths that contain spac
 | Windows PowerShell | `.\overexile.exe --version` | `.\overexile.exe --help` |
 | macOS | `./OverExile.app/Contents/MacOS/overexile --version` | `./OverExile.app/Contents/MacOS/overexile --help` |
 
-For version 0.4.1, the version command prints `OverExile 0.4.1`. It exits before opening the planner.
+For version 0.4.5, the version command prints `OverExile 0.4.5`. It exits before opening the planner.
 
 ## Examples
 
@@ -45,6 +45,7 @@ Open the PoE2 PTR planner in a separate local profile on Linux.
 | `--help`, `-h` | Print the supported launch flags and exit. |
 | `--version`, `-V` | Print the installed app version and exit. |
 | `--planner-only` | Open the full planner in a normal window. |
+| `--safe` | Refresh the passive, item, or skill overlay on key or mouse-button release. Dragging the tree hides OverExile’s colored marks until release. On macOS, in-game releases require Input Monitoring permission. |
 | `--focus-only` | Hide the overlay when both the active game and OverExile lose focus. |
 | `--preview` | Use focus-independent visibility. This compatibility flag selects the normal visibility behavior. |
 | `--backend auto`, `--backend qt`, `--backend gtk` | Select the Linux overlay backend. Automatic selection uses the KDE helper on supported KDE Wayland sessions. |
@@ -55,9 +56,9 @@ Open the PoE2 PTR planner in a separate local profile on Linux.
 | `--import-builds FILE` | Merge one saved browser-companion export. |
 | `--firefox-profile PATH` | Select a Firefox profile to import. Choose this or `--import-builds` for one launch. |
 | `--reimport` | Refresh local saved builds from Firefox. |
-| `--build-planner PATH` | Specify PoE2’s optional native guide directory. |
-| `--no-native-guide` | Skip writing the native guide. Desktop comparison still works. |
-| `--tree-data PATH` | Use a local copy of the pinned PoE2 passive tree (0.5.5, revision 5). |
+| `--build-planner PATH` | Write `OverExile.build` to the specified PoE2 BuildPlanner directory. Use the folder watched by the game installation you play. |
+| `--no-native-guide` | Use overlay highlights for planned PoE2 passives and skip native file updates. |
+| `--tree-data PATH` | Supply a pinned PoE2 tree export. OverExile follows the build’s calculated revision, including PoE2 0.5.5 (5) and 1.0 (100). |
 | `--poe1-tree-data PATH` | Use a local copy of the pinned PoE1 passive tree (3.30, revision 330). |
 | `--inspect` | Report the game target, import count, public graph status, and native guide availability, then exit. |
 | `--capture PATH` | Save a diagnostic image of the detected game window, then exit. Use a PNG filename. |

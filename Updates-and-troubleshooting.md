@@ -4,7 +4,7 @@ OverExile keeps a tray icon while the game is closed. On macOS, look in the menu
 
 | Tray control | Use it to… |
 | --- | --- |
-| **Show / resume** | Resume a paused or collapsed overlay. Open the passive tree, PoE1 **Inventory**, or the PoE2 **Inventory** or **Skills** panel. |
+| **Show / resume** | Resume a paused or collapsed overlay. Open the passive tree, PoE1 **Inventory**, or PoE2 **Inventory**, **Skills**, or **Gemcutting**. |
 | **Pause overlay** | Hide the overlay until you resume it. |
 | **Check for updates** | Check for a stable release for your platform. |
 | **Automatic updates** | Save your preference for automatic checks and restarts. |
@@ -25,7 +25,7 @@ A complete managed installation checks at startup and every six hours by default
 1. Save any planner edits.
 2. Select **Check for updates** in the tray.
 3. Once the download finishes, select **Install update and restart** in the tray, or select the **↻** update indicator beside the planner’s OverExile version.
-4. After the restart, check for **OverExile v0.4.1** in the planner’s upper-right bar. To check a specific executable, run its version command. The 0.4.1 executable prints `OverExile 0.4.1`. [Version command for each platform](https://github.com/badhex/OverExile/wiki/Command-line)
+4. After the restart, check the version in the planner’s upper-right bar against the update you installed. To check a specific executable, run its version command. [Version command for each platform](https://github.com/badhex/OverExile/wiki/Command-line)
 
 Automatic restarts wait for an idle overlay and saved planner edits. Sign-in also postpones a restart. The standalone planner requires an explicit restart. If the new app fails to start, the updater restores the previous release. If the new app runs without confirming startup, the updater retains both releases and reports the result.
 
@@ -38,17 +38,19 @@ For a source build, a modified installation, or an archive without an updater, d
 | Symptom | What to check |
 | --- | --- |
 | **The tray icon is present, but the overlay is hidden.** | Restore the game and select **Show / resume**. Open a supported panel for that game. With `--focus-only`, focus the game or OverExile. |
-| **The planner opens, but there are no marks.** | Select a build for the active game, choose **Classic → Passives**, then switch to **Game tree**. Version 0.4.1 uses the PoE1 3.30 tree (revision 330) and the PoE2 0.5.5 tree (revision 5). PoE1 passives added by equipped cluster jewels have no fixed position on the base tree. |
+| **PoE2 shows no planned passives or the wrong stage.** | In Solved Exile, select a build and a stage with allocated passives. Open **Passive Skills → Build Planner** in PoE2. Set **Active Build** to **OverExile** and check the build name in its description. If you use `--build-planner PATH`, point it at the `BuildPlanner` directory watched by the running game. [PoE2 setup](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2) |
+| **Changing Needs allocation has no visible effect in PoE2.** | PoE2 supplies its native guide colors. The **Needs allocation (PoE1 only)** swatch is for OverExile’s planned-path overlay. Incorrect allocations, matching allocations, and search highlights have separate colors. [Highlight colors](https://github.com/badhex/OverExile/wiki/Configuration#change-the-highlight-colors) |
+| **The planner opens, but the overlay shows no marks.** | Select a build for the active game, choose **Classic → Passives**, then switch to **Game tree**. With `--safe`, release a key or mouse button to refresh. Supported public trees include PoE1 3.30 and PoE2 0.5.5 and 1.0. Equipped PoE1 cluster jewels add passives with no fixed public base-tree position. |
 | **I see the game’s passive tooltip instead of the build stats.** | In **Config → OverExile**, check the switch for that passive’s allocation and build membership. Hover it with the game focused. If OverExile cannot match the node, the game tooltip stays visible. [Choose passive tooltips](https://github.com/badhex/OverExile/wiki/Configuration#choose-passive-tooltips) |
 | **The Game tree switch is missing on the updated toolbar.** | Check the OverExile version in the upper-right bar. Versions 0.3.1 and later support the updated toolbar. In **Classic**, open **Passives** and look beside **Compare**. [Install an update](#install-an-update) |
 | **I cannot find the Items or Skills guide button.** | In PoE1, open **Inventory** and look for both labels at the lower left. In PoE2’s mouse-and-keyboard layout, look below the gold total in **Inventory** or at the same height on the right edge of **Skills**. [Guide locations](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game) |
 | **I can see equipped items but cannot find the build’s spare gear.** | Expand **Stash** in the Items guide. Scroll over an item or drag the shared scrollbar to see more rows. [Equipment and Stash](https://github.com/badhex/OverExile/wiki/Feature-tour#browse-equipment-and-stash) |
 | **A guide covers the place where a game tooltip normally opens.** | Hover the item or gem in PoE2. Its tooltip shows through the overlapping part of either guide. [Read in-game tooltips](https://github.com/badhex/OverExile/wiki/Feature-tour#read-in-game-tooltips) |
 | **Marks vanish after a large zoom or pan.** | Give OverExile time to match the visible passives again. At an extreme starting zoom, zoom out one step. |
-| **A tooltip covers the PoE2 passive tree controls.** | In 0.4.1 either the **Passive Skills** title or the **Weapon Set** controls can identify the tree. If both are covered, move the pointer to expose one. Highlights remain clipped at tooltip and HUD edges. [PoE2 tree recognition](https://github.com/badhex/OverExile/wiki/Feature-tour#poe2-paths-and-tree-recognition) |
+| **A tooltip covers the PoE2 passive tree controls.** | Either the **Passive Skills** title or the **Weapon Set** controls can identify the tree. If both are covered, move the pointer to expose one. The early-game layout with no Ascendancy Points row is supported in 0.4.5. [PoE2 tree recognition](https://github.com/badhex/OverExile/wiki/Feature-tour#poe2-paths-and-tree-recognition) |
 | **My saved build is missing.** | Check that the active planner matches the game. For PoE2, also check **Live** versus **PTR**. On Linux, reconnect your build after changing between GTK and Qt. [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports) |
 | **A guide URL does not load.** | Open **Import a guide** and select **?** for the active game’s supported sites. Use a public HTTPS link to an individual guide or build share. [Supported links by site](https://github.com/badhex/OverExile/wiki/Builds-and-imports#guide-import-support-by-site) |
-| **A Mobalytics Conquerors of Wraeclast guide reports an unsupported tree version.** | Check that OverExile is running 0.4.1, then load the guide URL again. Choose the full guide or a single variant. If it still fails, copy the visible import error before selecting **Dismiss**. [Import instructions](https://github.com/badhex/OverExile/wiki/Builds-and-imports#import-a-guide-by-url) |
+| **A Mobalytics Conquerors of Wraeclast guide reports an unsupported tree version.** | Use OverExile 0.4.1 or later and load the guide URL again. Choose the full guide or a single variant. If it still fails, copy the visible import error before selecting **Dismiss**. [Import instructions](https://github.com/badhex/OverExile/wiki/Builds-and-imports#import-a-guide-by-url) |
 | **A PoE2 Vault build imports with an empty passive tree.** | Open **Notes** for the guide’s suggested route. PoE2 Vault publishes those recommendations as text. |
 | **The guide button asks for a planner panel in Workstation.** | Open the in-game passive tree. In Workstation, select **Add panel**, then **Gear** for the Items guide or **Skills** for the Skills guide. |
 | **A Windows runtime DLL is missing or macOS cannot capture the game.** | Follow your platform’s runtime or screen-recording steps. [Installation](https://github.com/badhex/OverExile/wiki/Installation) |

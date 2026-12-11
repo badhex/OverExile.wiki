@@ -9,25 +9,27 @@ Select the **OverExile** version button in the upper-right bar to open **Config 
 
 OverExile highlights the selected entry and its settings card. The **↻** button beside the version reopens the same profile and realm. When an update is ready, its tooltip names the version it will install. [Reload or update the overlay](https://github.com/badhex/OverExile/wiki/Updates-and-troubleshooting#reload-the-overlay)
 
-![OverExile 0.4.1 Config card with four highlight colors and four Solved Exile node tooltip switches.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/config-041.png)
+![OverExile 0.4.5 Config card showing Needs allocation (PoE1 only), the other highlight colors, and the four passive tooltip switches.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/config-045.png)
 
 In **0.2.1**, open **OverExile** beside **Compare**. That version uses **Allocated: Off/On** for matching passives. Version 0.2.2 adds the color editors.
 
 ## Change the highlight colors
 
-| Field | Default | Meaning |
-| --- | --- | --- |
-| Needs allocation | `#00e5ff` | A planned passive or path still needs allocation. |
-| Incorrect allocation | `#ff3545` | A verified allocation falls outside the build. |
-| Allocated | `#68b8c4` | A verified allocation matches the build. |
-| Search matches | `#ff6767` | A passive matches the tree search. |
+| Field | Default | Applies to | Meaning |
+| --- | --- | --- | --- |
+| Needs allocation (PoE1 only) | `#00e5ff` | PoE1 planned paths | A planned passive still needs a point. |
+| Incorrect allocation | `#ff3545` | Both games | A verified allocation falls outside the build. |
+| Allocated | `#68b8c4` | Both games | The allocation matches the build and **Show allocated** is on. |
+| Search matches | `#ff6767` | Both games | A passive matches the tree search. |
+
+PoE2 chooses the color of its native planned-passive hints. To see them, open **Passive Skills → Build Planner** and check that **Active Build** shows **OverExile**. [PoE2 setup](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
 
 1. Under **Highlight colors**, select the swatch for the mark you want to change.
 2. Adjust its red, green, and blue sliders. You can also enter a six-digit hex value and press **Enter**.
 3. To include matching nodes and paths on the tree, select **Show allocated**.
 4. To restore all four default colors, select **Reset colors**.
 
-![Red, Green, and Blue sliders expanded for the Needs allocation swatch.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/color-controls.png)
+![The Needs allocation (PoE1 only) swatch with its hex field and expanded red, green, and blue sliders.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/color-controls-045.png)
 
 OverExile saves the colors and **Show allocated** in the planner profile.
 
@@ -65,4 +67,4 @@ PoE1 and PoE2 have separate build libraries. In PoE2, **Live** and **PTR** keep 
 
 OverExile keeps its web profile in the operating system’s local application data directory. Use `--data-dir PATH` to choose another directory. On Linux, the Qt and GTK backends keep separate browser stores.
 
-OverExile can write `OverExile.build` to PoE2’s `BuildPlanner` directory. Use `--build-planner PATH` to specify that directory. Use `--no-native-guide` for desktop comparison alone. [Command line](https://github.com/badhex/OverExile/wiki/Command-line)
+OverExile writes the selected build and stage to `OverExile.build` in PoE2’s watched `BuildPlanner` directory. Use `--build-planner PATH` to point it at another game installation. If you launch with `--no-native-guide` or OverExile cannot write the file, the desktop overlay draws the planned path using its saved color. [Command line](https://github.com/badhex/OverExile/wiki/Command-line)
