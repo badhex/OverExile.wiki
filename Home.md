@@ -3,11 +3,9 @@ OverExile 0.4.1 brings the Solved Exile build planner to Path of Exile 1 (PoE1) 
 ## Get started
 
 1. [Install OverExile for your platform](https://github.com/badhex/OverExile/wiki/Installation).
-2. To edit a build in a normal window, start OverExile with `--planner-only`. For the live overlay, start the game and OverExile. If both games are open, focus the one you want.
+2. Start OverExile with `--planner-only` to open the planner without live screen capture. For the live overlay, start the game and OverExile. If both games are open, focus the one you want.
 3. Open **Builds** in the matching planner and select or import a build.
 4. In live mode, open the game's passive tree. OverExile selects **Tree** in the planner. **Game tree** shows planned allocations over the game.
-
-The 0.4.1 live overlay repeatedly reads game pixels to track the tree and detect open panels. Grinding Gear Games’ published overlay rules limit screen reads to one per manual keypress. The standalone planner skips game capture. [GGG third-party policy](https://www.pathofexile.com/developer/docs) · [0.4.1 capture code](https://github.com/badhex/OverExile/blob/v0.4.1/src/desktop.rs#L847) · [Standalone planner commands](https://github.com/badhex/OverExile/wiki/Command-line#examples)
 
 ## New in 0.4.1
 

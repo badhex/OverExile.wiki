@@ -69,7 +69,7 @@ The macOS bundle uses ad hoc signing and lacks Apple notarization. The Windows r
 
 ## First launch
 
-To edit builds in a regular window, launch `--planner-only`. For the live overlay, see how this release uses screen capture, then follow the steps below. [Screen capture and standalone mode](https://github.com/badhex/OverExile/wiki/Home#get-started) · [Command line](https://github.com/badhex/OverExile/wiki/Command-line)
+To edit builds without live screen capture, start OverExile with `--planner-only`. [Commands for each platform](https://github.com/badhex/OverExile/wiki/Command-line#examples)
 
 1. Start PoE1 or PoE2 in windowed or borderless mode. If both games are open, focus the one you want to use.
 2. Open the game’s passive tree. OverExile selects **Tree** in the matching Solved Exile planner.
