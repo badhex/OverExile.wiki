@@ -6,7 +6,7 @@ Run commands from the extracted release folder. For file paths that contain spac
 | Windows PowerShell | `.\overexile.exe --version` | `.\overexile.exe --help` |
 | macOS | `./OverExile.app/Contents/MacOS/overexile --version` | `./OverExile.app/Contents/MacOS/overexile --help` |
 
-For version 0.4.5, the version command prints `OverExile 0.4.5`. It exits before opening the planner.
+For version 0.4.8, the version command prints `OverExile 0.4.8`. It exits before opening the planner.
 
 ## Examples
 
@@ -45,7 +45,7 @@ Open the PoE2 PTR planner in a separate local profile on Linux.
 | `--help`, `-h` | Print the supported launch flags and exit. |
 | `--version`, `-V` | Print the installed app version and exit. |
 | `--planner-only` | Open the full planner in a normal window. |
-| `--safe` | Refresh the passive, item, or skill overlay on key or mouse-button release. Dragging the tree hides OverExile’s colored marks until release. On macOS, in-game releases require Input Monitoring permission. |
+| `--safe` | Accepted for existing shortcuts. Input-triggered capture is the default on every launch. A key or mouse-button release or vertical wheel turn in the game or overlay refreshes Passives, Items, and Skills. [Capture timing and tree dragging](https://github.com/badhex/OverExile/wiki/Feature-tour#when-the-overlay-refreshes) |
 | `--focus-only` | Hide the overlay when both the active game and OverExile lose focus. |
 | `--preview` | Use focus-independent visibility. This compatibility flag selects the normal visibility behavior. |
 | `--backend auto`, `--backend qt`, `--backend gtk` | Select the Linux overlay backend. Automatic selection uses the KDE helper on supported KDE Wayland sessions. |

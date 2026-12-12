@@ -62,7 +62,7 @@ The macOS build requires macOS 15 or newer. **Apple menu → About This Mac** sh
 
 2. Compare the hash with the row for that ZIP in `SHA256SUMS`.
 3. Open the ZIP in Finder. Move the complete `OverExile.app` to a writable Applications folder.
-4. Open `OverExile.app`. If prompted, allow OverExile under **System Settings → Privacy & Security → Screen & System Audio Recording**.
+4. Open `OverExile.app`. Under **System Settings → Privacy & Security**, allow OverExile in **Screen & System Audio Recording** to capture the game window and **Input Monitoring** to detect key releases, mouse-button releases, and wheel turns in the game.
 5. If macOS requests a restart, quit and reopen OverExile.
 
 The macOS bundle uses ad hoc signing and lacks Apple notarization. The Windows release lacks an Authenticode publisher signature. The project tested gameplay on Linux with KDE. Windows and macOS gameplay support is experimental. [Platform test notes for the latest release](https://github.com/badhex/OverExile/releases/latest)
@@ -72,13 +72,13 @@ The macOS bundle uses ad hoc signing and lacks Apple notarization. The Windows r
 To edit builds without live screen capture, start OverExile with `--planner-only`. [Commands for each platform](https://github.com/badhex/OverExile/wiki/Command-line#examples)
 
 1. Start PoE1 or PoE2 in windowed or borderless mode. If both games are open, focus the one you want to use.
-2. Open the game’s passive tree. OverExile selects **Tree** in the matching Solved Exile planner.
+2. Open the game’s passive tree. If it was already open when you launched OverExile, release a key or turn the mouse wheel in the game to trigger the first capture. OverExile selects **Tree** in the matching Solved Exile planner.
 3. Select a build from **Builds**. For a first build, use **Import**.
 4. For a click-through game tree, choose **Classic** in Solved Exile’s appearance settings and open **Passives**.
-5. With OverExile 0.4.5 in PoE2, check that **Passive Skills → Build Planner → Active Build** shows **OverExile**. Future build and stage changes in Solved Exile update this guide automatically. [Passive guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
+5. In PoE2, check that **Passive Skills → Build Planner → Active Build** shows **OverExile**. Future build and stage changes in Solved Exile update this guide automatically. [Passive guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
 
 The button in the planner’s upper-right bar shows the running version. For a terminal check, run the version command from the extracted folder. [Version commands](https://github.com/badhex/OverExile/wiki/Command-line)
 
-![OverExile v0.4.5 and the adjacent reload button.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/version-045.png)
+![OverExile v0.4.8 and the adjacent reload button.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/version-048.png)
 
 The planner needs an internet connection. OverExile downloads the public passive-tree data for the selected game on first use. [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports)

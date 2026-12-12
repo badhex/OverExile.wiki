@@ -2,6 +2,8 @@
 
 Use Rust 1.90 or newer. Clone the repository and run the build commands from its root. To reproduce a published build, check out the matching release tag first. [Source repository](https://github.com/badhex/OverExile) · [Published tags and downloads](https://github.com/badhex/OverExile/releases)
 
+Development after 0.4.8 continues on the 0.5.0 branch. [dev/0.5.0](https://github.com/badhex/OverExile/tree/dev/0.5.0)
+
 ```sh
 git clone https://github.com/badhex/OverExile.git
 cd OverExile
@@ -70,10 +72,10 @@ The PoE1 checks cover game selection and browser-library transfers. The Mobalyti
 
 | Component | Responsibility |
 | --- | --- |
-| Desktop capture | Read rendered pixels from the game window through operating-system APIs. |
+| Desktop capture | Take one game-window image after a manual key or mouse-button release or a burst of vertical wheel turns. Passives, Items, and Skills use the same pixels. |
 | Tree matching | Map visible passives to public tree data and compare confirmed allocations with the selected build. |
 | Planner bridge | Read Solved Exile’s selected build and measure the areas where the planner accepts input. |
 | Desktop host | Follow the focused game when PoE1 and PoE2 are both open. Show its planner and route clicks in exposed areas to the game. |
-| Native guide | Atomically update the owned `OverExile.build` in PoE2’s watched directory when the build or stage changes. While waiting for the game, set the saved guide path for the single configured character or the named `--guide-character`. PoE2 draws planned passives. The desktop renderer draws off-build allocations, search matches, and Node power. |
+| Native guide | Atomically update `OverExile.build` in PoE2’s watched directory with the selected passives, weapon sets, and skill gems. While waiting for the game, set the saved guide path for the single configured character or the named `--guide-character`. PoE2 draws planned passives. The desktop renderer draws off-build allocations, search matches, and Node power. |
 
-OverExile verifies each downloaded public tree against its pinned SHA-256 digest. Version 0.4.5 supports PoE1 3.30 (revision 330) and PoE2 0.5.5 and 1.0 (revisions 5 and 100). It follows the active Solved Exile calculation, including converted and unsaved builds. [PoE1 passive tree data](https://github.com/grindinggear/skilltree-export) · [PoE2 passive tree data](https://github.com/grindinggear/poe2-skilltree-export) · [PoE2 Build Planner format](https://www.pathofexile.com/developer/docs/game#buildplanner)
+OverExile verifies each downloaded public tree against its pinned SHA-256 digest. Version 0.4.8 supports PoE1 3.30 (revision 330) and PoE2 0.5.5 and 1.0 (revisions 5 and 100). It follows the active Solved Exile calculation, including converted and unsaved builds. [PoE1 passive tree data](https://github.com/grindinggear/skilltree-export) · [PoE2 passive tree data](https://github.com/grindinggear/poe2-skilltree-export) · [PoE2 Build Planner format](https://www.pathofexile.com/developer/docs/game#buildplanner)

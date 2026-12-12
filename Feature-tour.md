@@ -14,6 +14,12 @@ The colored dots and percentage labels show the selected **Node power** calculat
 | Muted cyan | The allocation matches the build. Enable **Show allocated** to see it. |
 | Coral ring | The passive matches your tree search. |
 
+### When the overlay refreshes
+
+Release a key or mouse button in the game or overlay to refresh the guides. OverExile takes one image of the game window and uses it for Passives, Items, and Skills. A vertical wheel turn also triggers a refresh. Several quick turns share one capture after zoom settles. This is the default on every launch.
+
+When you drag the game tree, the colored marks and Node power disappear from the first movement until you release the mouse. The planner panels stay visible. Hovering over a passive, item, or menu and leaving the game idle take no game screenshots. If you opened a panel before starting OverExile, release a key with that panel visible to show its guide.
+
 ### Follow a build in PoE2
 
 1. In Solved Exile, open your build and choose the stage you want to follow.
@@ -21,6 +27,8 @@ The colored dots and percentage labels show the selected **Node power** calculat
 3. Return to the tree to see which nodes to take. When you switch builds or stages in Solved Exile, the game reloads the same `OverExile.build` file with the new passives and weapon-set assignments. [GGG’s Build Planner documentation](https://www.pathofexile.com/developer/docs/game#buildplanner)
 
 PoE2 saves **Active Build** per character when it exits. Leave OverExile in the tray, or start it before PoE2, to prepare the choice for the next game launch. OverExile selects its guide automatically for the sole character with a saved guide entry. For a new character or several saved characters, use `--guide-character "CharacterName"`. The in-game picker applies a change immediately during play. [Command line](https://github.com/badhex/OverExile/wiki/Command-line)
+
+To clear spent branches from the in-game route, turn on **Hide allocated passives in the PoE2 in-game guide**. OverExile recognizes spent points under the cyan guide outline and can match shared passives across older and newer tree layouts. [Filter completed PoE2 passives](https://github.com/badhex/OverExile/wiki/Configuration#filter-completed-poe2-passives)
 
 In PoE1, choose **Needs allocation (PoE1 only)** in Config to change the planned-path color. Off-build warnings, optional matching allocations, search rings, and Node power are available in both games. [Highlight colors](https://github.com/badhex/OverExile/wiki/Configuration#change-the-highlight-colors)
 
@@ -43,7 +51,7 @@ In PoE1, the overlay recognizes allocated mastery icons. Passives added by equip
 
 1. Select your build in Solved Exile.
 2. Open the game's passive tree and switch to **Game tree**.
-3. With the game in focus, hover an unallocated passive in your selected build.
+3. With the game in focus, hover an unallocated passive in your selected build. Once the game tooltip appears, release a key that has no binding in your setup so OverExile can identify the node in the new capture.
 4. To allocate the passive, click it in the game as usual.
 
 When OverExile matches the passive, Solved Exile’s tooltip shows its effect on your build. **This node** shows the change from the passive alone. If the card shows **With the path**, that estimate includes the points needed to reach the passive. If OverExile cannot match the node, the game’s own tooltip stays visible. You can choose which passives show planner tooltips separately for each game. [Choose passive tooltips](https://github.com/badhex/OverExile/wiki/Configuration#choose-passive-tooltips)
@@ -59,7 +67,7 @@ Select a build in Solved Exile. Use the mouse-and-keyboard layout and open the p
 | PoE1 **Inventory** (default **I**) | At the lower-left edge, select **Items guide** for gear or **Skills guide** directly below it for gems. | Your equipment and its socketed gems alongside the build |
 | PoE2 **Inventory** | Select **Items guide** just below the gold total, at the panel’s left edge. | Equipped gear and spare items in the build’s Stash |
 | PoE2 **Skills** | Select **Skills guide** at the panel’s lower-right edge, level with the Items guide button. | Your socketed gems and the build’s skill and support gems |
-| PoE2 **Gemcutting** | Select **Skills guide** to the right of the gem search box at the bottom. | The active stage’s gems while choosing a gem to cut |
+| PoE2 **Gemcutting** | Open an Uncut Gem and select the game’s **OverExile** filter. | An Uncut Skill Gem shows the build’s active skills. An Uncut Support Gem shows their linked supports. |
 
 In PoE2, open both panels to keep both buttons visible and place the active guide between them. In 0.4.1 the buttons keep their **Items guide** and **Skills guide** labels while a guide is open. Select the other button to switch guides. Select the active button again to close the guide.
 
@@ -73,9 +81,19 @@ The **Items guide** opens with **Stash** collapsed so the equipment can use the 
 
 ![Full-screen Path of Exile 2 with the Act 1 Items guide open, Stash collapsed, and the character’s inventory visible on the right.](https://raw.githubusercontent.com/badhex/OverExile/22591983d1d5349f03bec731d1be881b2f06873665a119ab66357e2e3ad0076d/docs/screenshots/overexile-items-guide.png)
 
+### Search for an item on trade
+
+1. Select an item in Solved Exile’s **Items** tab or in the in-game **Items guide**.
+2. In the item inspector, select **Trade** beside **Copy**. The official trade site opens in your default browser for the active game.
+3. To search a particular league, choose it in Solved Exile under **Trade → Search options → League**, then open the item’s **Trade** button again. With no league selected, OverExile looks up the current softcore challenge league on poe.ninja.
+
+Unique items use their name and available base type. Other items use their base, rarity, and matching implicit or explicit modifiers. A single positive roll becomes a minimum, so a ring with **+40 to maximum Life** also finds rings with a higher roll. You can refine the filters on the trade site.
+
+![The item inspector for a rare Gold Ring with life and fire resistance, showing Trade beside Copy.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/item-trade-048.png)
+
 ### Compare skill groups
 
-In **Skills** and **Gemcutting**, scroll down to see each skill group in planner order. Long group names wrap. The guide opens beside the centered Gemcutting window on the side with more room.
+In **Skills → Skills guide**, scroll down to see each skill group in planner order. Long group names wrap. In PoE2 **Gemcutting**, the native **OverExile** filter follows the skill set selected in Solved Exile. Switch skill sets in the planner to change which gems the game offers for that build stage.
 
 The Act 4 guide in this example includes **Pounce** and its **Shocking Leap** support gem. Compare the guide with your socketed skills on the left. If **Inventory** is also open, select **Items guide** on the right to switch to equipment.
 
@@ -83,7 +101,7 @@ The Act 4 guide in this example includes **Pounce** and its **Shocking Leap** su
 
 ### Read in-game tooltips
 
-Hover an item, skill gem, or support gem **in PoE2**. Its native tooltip shows through the part of either guide it overlaps. When a tooltip such as **Mana Remnants** covers most of **Skills**, OverExile looks for the title or exposed socket rows.
+Hover an item, skill gem, or support gem **in PoE2** to open its native tooltip. If a guide covers the tooltip, keep the pointer there and release an unbound key. OverExile uses that capture to clear the overlapping part of the guide. A visible **Skills** title or exposed socket rows can identify the panel even under a large tooltip such as **Mana Remnants**.
 
 ## Switch to the full planner
 
@@ -91,12 +109,13 @@ Use the square switch beside **Compare** on the Classic toolbar. The overlay sta
 
 ![The Game tree switch on the Solved Exile toolbar.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/tree-switch.png)
 
-Select the switch again to return to the game tree. The game keeps its camera position and allocations.
+Select the switch again to return to the game tree. If **Node power** is enabled, its overlay redraws from the last captured game view as soon as Solved Exile’s calculation is ready.
 
 ## Find a passive or compare its effect
 
 - Enter a name or stat in **Search nodes** to highlight tree matches. In PoE1 the search moves to the right edge when you collapse the sidebar. In PoE2 it leaves room for the game’s controls.
-- Open **Node power** and choose **DPS**, **Defence**, or **Both** to see Solved Exile’s calculation.
+- Open **Node power** and choose **DPS**, **Defence**, or **Both** to see Solved Exile’s calculation. Editing a passive updates the marks when the calculation finishes. OverExile can recenter the hidden planner tree if its camera loses the nodes visible in-game.
+- Open **Active skill** in the left panel to change which skill you’re inspecting. The center stays transparent and open to game clicks while you choose.
 - Press **Ctrl+K** for the planner search palette while the expanded overlay or game has focus.
 
 ## Bring in a guide

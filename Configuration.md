@@ -9,9 +9,22 @@ Select the **OverExile** version button in the upper-right bar to open **Config 
 
 OverExile highlights the selected entry and its settings card. The **↻** button beside the version reopens the same profile and realm. When an update is ready, its tooltip names the version it will install. [Reload or update the overlay](https://github.com/badhex/OverExile/wiki/Updates-and-troubleshooting#reload-the-overlay)
 
-![OverExile 0.4.5 Config card showing Needs allocation (PoE1 only), the other highlight colors, and the four passive tooltip switches.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/config-045.png)
-
 In **0.2.1**, open **OverExile** beside **Compare**. That version uses **Allocated: Off/On** for matching passives. Version 0.2.2 adds the color editors.
+
+## Adjust panel opacity
+
+Open **Config → OverExile → Panel opacity**. Each slider starts at **100%**, the planner’s normal appearance. Move one toward **0%** to see more of the game through that area. Changes apply immediately and are saved in the planner profile.
+
+| Slider | Area it changes |
+| --- | --- |
+| **Left panel** | Character stats and the **Active skill** selector |
+| **Right panel** | The Inspector |
+| **Version bar** | The site’s version strip, including the OverExile and reload buttons when they appear there |
+| **Build toolbar** | The row with the current build and its actions |
+| **Section tabs** | The navigation row with **Tree**, **Items**, **Skills**, and **Config** |
+| **Tree controls** | The controls over the passive tree, including node search and **Node power** |
+
+![The six Panel opacity sliders, with Left panel set to 70% and the others at 100%.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/panel-opacity-048.png)
 
 ## Change the highlight colors
 
@@ -33,9 +46,15 @@ PoE2 chooses the color of its native planned-passive hints. To see them, open **
 
 OverExile saves the colors and **Show allocated** in the planner profile.
 
+## Filter completed PoE2 passives
+
+Enable **Config → OverExile → Hide allocated passives in the PoE2 in-game guide** to trim completed branches from `OverExile.build`. The switch defaults to **off**. Your Solved Exile build keeps its full tree and skill gems.
+
+Open **Passive Skills** and release a key or finish a pan with the branch visible. An unfinished branch keeps its first connection to the allocated tree. If OverExile has seen unfinished branches at both ends of an allocated path in the same weapon set, it keeps the connecting path too. **Show allocated** controls the marks drawn by the desktop overlay. [Follow a build in PoE2](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
+
 ## Choose passive tooltips
 
-Open **Config → OverExile → Solved Exile node tooltips** in the planner for the game you want to change. Turn a switch on to show Solved Exile’s build comparison when you hover a matching passive. Turn it off to keep the in-game tooltip. The four switches are saved separately for PoE1 and PoE2.
+Open **Config → OverExile → Solved Exile node tooltips** in the planner for the game you want to change. Turn a switch on to show Solved Exile’s build comparison when OverExile captures a matching passive’s tooltip. Turn it off to keep the in-game tooltip. The four switches are saved separately for PoE1 and PoE2. [Inspect a passive](https://github.com/badhex/OverExile/wiki/Feature-tour#inspect-an-unallocated-passive)
 
 | Switch | Default |
 | --- | --- |
@@ -52,7 +71,7 @@ Use Solved Exile’s **Classic** appearance and the **Passives** tab for a click
 
 The overlay normally stays visible over the game after focus moves to another monitor. On KDE Wayland, other applications and the system tray can cover it.
 
-In fullscreen, opening or browsing the **Items guide** or **Skills guide** keeps PoE2 in focus and the desktop dock hidden. To type in a guide, click its text field.
+On KDE Wayland, a taskbar already covered by the fullscreen game stays covered when you click Solved Exile, including on successive clicks. Switching to another application releases that window ordering. To type in an Items or Skills guide, click its text field.
 
 | Desired behavior | Setting |
 | --- | --- |
