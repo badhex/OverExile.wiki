@@ -1,4 +1,4 @@
-OverExile brings the Solved Exile build planner into Path of Exile 1 (PoE1) and Path of Exile 2 (PoE2). Each game has its own planner and build library. This wiki covers version 0.4.8. [Download the latest published release](https://github.com/badhex/OverExile/releases/latest)
+OverExile brings the Solved Exile build planner into Path of Exile 1 (PoE1) and Path of Exile 2 (PoE2). Each game has its own planner and build library. This wiki covers features through version 0.5.0. [Download the latest published release](https://github.com/badhex/OverExile/releases/latest)
 
 ## Get started
 
@@ -6,6 +6,13 @@ OverExile brings the Solved Exile build planner into Path of Exile 1 (PoE1) and 
 2. Start OverExile with `--planner-only` to open the planner without live screen capture. For the live overlay, start the game and OverExile. If both games are open, focus the one you want.
 3. Open **Builds** in the matching planner and select or import a build.
 4. Open the game’s passive tree and choose **Game tree**. In PoE1, OverExile draws the planned path. In PoE2, check that **Build Planner → Active Build** shows **OverExile** to see the passives to take.
+
+## New in 0.5.0
+
+- Panel opacity lets the game show through in both Config and Game tree. Try **Left panel** at 50% to keep your stats and the game visible together. [Adjust panel opacity](https://github.com/badhex/OverExile/wiki/Configuration#adjust-panel-opacity)
+- Opening the passive tree gives the game 650 ms to draw the panel before OverExile captures it. This helps the first key or mouse-button release bring up the overlay even when the tree opens slowly. [When the overlay refreshes](https://github.com/badhex/OverExile/wiki/Feature-tour#when-the-overlay-refreshes)
+
+[0.5.0 release notes](https://github.com/badhex/OverExile/blob/8897d3de20234eeb8cced7e757a55724e5eeb3be7d42b26b9f804784a400ffab/docs/releases/v0.5.0.md)
 
 ## New in 0.4.8
 

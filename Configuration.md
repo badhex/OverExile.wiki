@@ -13,7 +13,7 @@ In **0.2.1**, open **OverExile** beside **Compare**. That version uses **Allocat
 
 ## Adjust panel opacity
 
-Open **Config → OverExile → Panel opacity**. Each slider starts at **100%**, the planner’s normal appearance. Move one toward **0%** to see more of the game through that area. Changes apply immediately and are saved in the planner profile.
+Open **Config → OverExile → Panel opacity**. Each slider starts at **100%**, the planner’s normal appearance. In OverExile 0.5.0, setting **Left panel** to **50%** lets you see the game through your character stats in both Config and Game tree. At **0%**, the panel disappears. Changes apply immediately, and your planner profile remembers each slider separately.
 
 | Slider | Area it changes |
 | --- | --- |

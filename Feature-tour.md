@@ -18,7 +18,9 @@ The colored dots and percentage labels show the selected **Node power** calculat
 
 Release a key or mouse button in the game or overlay to refresh the guides. OverExile takes one image of the game window and uses it for Passives, Items, and Skills. A vertical wheel turn also triggers a refresh. Several quick turns share one capture after zoom settles. This is the default on every launch.
 
-When you drag the game tree, the colored marks and Node power disappear from the first movement until you release the mouse. The planner panels stay visible. Hovering over a passive, item, or menu and leaving the game idle take no game screenshots. If you opened a panel before starting OverExile, release a key with that panel visible to show its guide.
+In 0.5.0, OverExile waits 650 ms after the game input that opens the passive tree so the tree can appear before the capture. If the tree takes longer to draw or was already open when you started OverExile, release an unbound key with the tree visible to refresh it.
+
+When you drag the game tree, the colored marks and Node power disappear from the first movement until you release the mouse. The planner panels stay visible. Hovering over a passive, item, or menu and leaving the game idle take no game screenshots.
 
 ### Follow a build in PoE2
 
