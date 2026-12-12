@@ -2,7 +2,7 @@
 
 Use Rust 1.90 or newer. Clone the repository and run the build commands from its root. To reproduce a published build, check out the matching release tag first. [Source repository](https://github.com/badhex/OverExile) · [Published tags and downloads](https://github.com/badhex/OverExile/releases)
 
-Development after 0.4.8 continues on the 0.5.0 branch. [dev/0.5.0](https://github.com/badhex/OverExile/tree/dev/0.5.0)
+Development continues on the 0.5.1 branch. [dev/0.5.1](https://github.com/badhex/OverExile/tree/dev/0.5.1) · [0.5.0 release PR](https://github.com/badhex/OverExile/pull/17)
 
 ```sh
 git clone https://github.com/badhex/OverExile.git
@@ -78,4 +78,4 @@ The PoE1 checks cover game selection and browser-library transfers. The Mobalyti
 | Desktop host | Follow the focused game when PoE1 and PoE2 are both open. Show its planner and route clicks in exposed areas to the game. |
 | Native guide | Atomically update `OverExile.build` in PoE2’s watched directory with the selected passives, weapon sets, and skill gems. While waiting for the game, set the saved guide path for the single configured character or the named `--guide-character`. PoE2 draws planned passives. The desktop renderer draws off-build allocations, search matches, and Node power. |
 
-OverExile verifies each downloaded public tree against its pinned SHA-256 digest. Version 0.4.8 supports PoE1 3.30 (revision 330) and PoE2 0.5.5 and 1.0 (revisions 5 and 100). It follows the active Solved Exile calculation, including converted and unsaved builds. [PoE1 passive tree data](https://github.com/grindinggear/skilltree-export) · [PoE2 passive tree data](https://github.com/grindinggear/poe2-skilltree-export) · [PoE2 Build Planner format](https://www.pathofexile.com/developer/docs/game#buildplanner)
+OverExile verifies each downloaded public tree against its pinned SHA-256 digest. Version 0.5.0 supports PoE1 3.30 (revision 330) and PoE2 0.5.5 and 1.0 (revisions 5 and 100). It follows the active Solved Exile calculation, including converted and unsaved builds. [PoE1 passive tree data](https://github.com/grindinggear/skilltree-export) · [PoE2 passive tree data](https://github.com/grindinggear/poe2-skilltree-export) · [PoE2 Build Planner format](https://www.pathofexile.com/developer/docs/game#buildplanner)
