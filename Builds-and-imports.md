@@ -26,7 +26,7 @@ Use the build’s loadout selector to switch between imported stages. Open **Not
 
 In PoE2, the selected stage supplies the passives and weapon-set assignments for the in-game Build Planner, and the selected skill set supplies the skills and supports for the **OverExile** Gemcutting filter. Check **Active Build** if the game was open when you first exported the guide. Guides that supply a route only as text keep that advice in **Notes**. [Follow a build in PoE2](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
 
-In 0.4.1, PoE2 Mobalytics **Conquerors of Wraeclast** guides use the passive tree version Solved Exile expects for both import choices. The screen reports progress while the build opens. If prompted, choose whether to save your current build. If the import fails, read the error before selecting **Dismiss**.
+The import screen shows progress while the build opens. If prompted, choose whether to save your current build. If the import fails, read the error before selecting **Dismiss**.
 
 ![Plant Druid Perfected with options to import the full guide or the selected Act 1 variant.](https://raw.githubusercontent.com/badhex/OverExile/8b674d9c1535abe776b91e0a7af0e4806e596cdb9b4607f3edf0c386b0e430ce/docs/screenshots/overexile-build-importer.png)
 
@@ -69,6 +69,10 @@ A full PoE1 import keeps the stages, equipment sets, skill groups, and notes sup
 | Sign-in-only pages, build directories, standalone video URLs, or sites outside this table | No | No | No | No | No |
 
 For a PoE2 Vault build, open **Notes** to follow the suggested route. The imported build starts with an empty passive tree.
+
+For a **PoE Vault** article with only an embedded planner, open that planner and select **Export .build**. In Solved Exile, open **Builds → Import → Paste a build → File → Open guide build** and choose the downloaded file.
+
+Older PoE2 guides may use a gem’s former name. OverExile resolves these during import and when updating a tracked guide. For example, **Accelerated Growth II** appears as **Malignant Growth** in the Skills guide and Gemcutting.
 
 For a Path of Building 2 share, the full import keeps the sets in the file. Multiple named passive trees can also appear in **Build variant**. Selecting one uses the gear and skill sets with matching names.
 

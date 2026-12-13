@@ -6,6 +6,7 @@ OverExile keeps a tray icon while the game is closed. On macOS, look in the menu
 | --- | --- |
 | **Show / resume** | Resume a paused or collapsed overlay. Open the passive tree, PoE1 **Inventory**, or PoE2 **Inventory** or **Skills**. PoE2 **Gemcutting** uses the game’s **OverExile** filter. |
 | **Pause overlay** | Hide the overlay until you resume it. |
+| **Reset overlay opacity** | Restore every opacity slider to 100%, including the guides and tree highlights. |
 | **Check for updates** | Check for a stable release for your platform. |
 | **Automatic updates** | Save your preference for automatic checks and restarts. |
 | **Install update and restart** | Apply a downloaded release and restart OverExile. Save your build first. |
@@ -50,7 +51,7 @@ For a source build, a modified installation, or an archive without an updater, d
 | **A guide covers the place where a game tooltip normally opens.** | Hover the item or gem in PoE2. With its tooltip visible, release an unbound key to update the opening in the overlay. [Read in-game tooltips](https://github.com/badhex/OverExile/wiki/Feature-tour#read-in-game-tooltips) |
 | **Trade opens the wrong league or shows “Retry trade.”** | Choose the league for the active game under **Trade → Search options → League**. Read any message beside the item’s **Trade** button and retry from the inspector. [Item trade search](https://github.com/badhex/OverExile/wiki/Feature-tour#search-for-an-item-on-trade) |
 | **Marks vanish after a large zoom or pan.** | Give OverExile time to match the visible passives again. At an extreme starting zoom, zoom out one step. |
-| **A tooltip covers the PoE2 passive tree controls.** | Either the **Passive Skills** title or the **Weapon Set** controls can identify the tree. If both are covered, expose one and release a key to refresh. The early-game layout with no Ascendancy Points row is also supported. [PoE2 tree recognition](https://github.com/badhex/OverExile/wiki/Feature-tour#poe2-paths-and-tree-recognition) |
+| **A tooltip covers the PoE2 passive tree controls.** | To open the planner, uncover **Passive Skills** or **Refund Passives** and release an unbound key. Once the planner is open, the weapon-set controls can keep the tree visible while a tooltip covers the title. [PoE2 tree recognition](https://github.com/badhex/OverExile/wiki/Feature-tour#poe2-paths-and-tree-recognition) |
 | **My saved build is missing.** | Check that the active planner matches the game. For PoE2, also check **Live** versus **PTR**. On Linux, reconnect your build after changing between GTK and Qt. [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports) |
 | **A guide URL does not load.** | Open **Import a guide** and select **?** for the active game’s supported sites. Use a public HTTPS link to an individual guide or build share. [Supported links by site](https://github.com/badhex/OverExile/wiki/Builds-and-imports#guide-import-support-by-site) |
 | **A Mobalytics Conquerors of Wraeclast guide reports an unsupported tree version.** | Use OverExile 0.4.1 or later and load the guide URL again. Choose the full guide or a single variant. If it still fails, copy the visible import error before selecting **Dismiss**. [Import instructions](https://github.com/badhex/OverExile/wiki/Builds-and-imports#import-a-guide-by-url) |
@@ -62,5 +63,7 @@ For a source build, a modified installation, or an archive without an updater, d
 | **The update action is unavailable.** | Finish sign-in, then check the tray status. For an incomplete or modified install, download a fresh archive. |
 
 ## Report a problem
+
+Select the bug icon beside **Reload** in the version bar or choose **Config → OverExile → Report bug**. The form opens in your browser so you can review the details before submitting. To propose a change, choose **Feature Request** in the issue chooser. [Open the issue chooser](https://github.com/badhex/OverExile/issues/new/choose)
 
 Include the OverExile version, operating system, desktop session, game patch, and steps that reproduce the problem. On Linux, include your overlay backend. Use `--inspect` to check game detection. Review any screenshot or log for private information before attaching it. [Command line](https://github.com/badhex/OverExile/wiki/Command-line) · [Bug report](https://github.com/badhex/OverExile/issues/new?template=bug_report.md)

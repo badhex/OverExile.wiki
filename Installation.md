@@ -72,13 +72,11 @@ The macOS bundle uses ad hoc signing and lacks Apple notarization. The Windows r
 To edit builds without live screen capture, start OverExile with `--planner-only`. [Commands for each platform](https://github.com/badhex/OverExile/wiki/Command-line#examples)
 
 1. Start PoE1 or PoE2 in windowed or borderless mode. If both games are open, focus the one you want to use.
-2. Open the game’s passive tree. If it was already open when you launched OverExile, release a key or turn the mouse wheel in the game to trigger the first capture. OverExile selects **Tree** in the matching Solved Exile planner.
+2. Open the game’s passive tree with your bound shortcut (default **P**) or the mouse. OverExile selects **Tree** in the matching Solved Exile planner. If the tree was already open when you launched OverExile, release an unbound key with the game’s tree title visible.
 3. Select a build from **Builds**. For a first build, use **Import**.
 4. For a click-through game tree, choose **Classic** in Solved Exile’s appearance settings and open **Passives**.
 5. In PoE2, check that **Passive Skills → Build Planner → Active Build** shows **OverExile**. Future build and stage changes in Solved Exile update this guide automatically. [Passive guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
 
-The button in the planner’s upper-right bar shows the running version. For a terminal check, run the version command from the extracted folder. [Version commands](https://github.com/badhex/OverExile/wiki/Command-line)
-
-![OverExile v0.4.8 and the adjacent reload button.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/version-048.png)
+The OverExile button in the planner’s upper-right bar shows the running version. You can also check it from the extracted folder with `--version`. [Version commands](https://github.com/badhex/OverExile/wiki/Command-line) · [See the version bar in game](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-your-character-with-a-build)
 
 The planner needs an internet connection. OverExile downloads the public passive-tree data for the selected game on first use. [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports)

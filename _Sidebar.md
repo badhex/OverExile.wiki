@@ -1,7 +1,7 @@
 **OverExile**
 
 - [Home](https://github.com/badhex/OverExile/wiki/Home)
-  - [New in 0.5.0](https://github.com/badhex/OverExile/wiki/Home#new-in-050)
+  - [What's new](https://github.com/badhex/OverExile/wiki/Home#whats-new)
 - [Installation](https://github.com/badhex/OverExile/wiki/Installation)
 - [Feature tour](https://github.com/badhex/OverExile/wiki/Feature-tour)
   - [PoE2 Build Planner](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
@@ -19,4 +19,4 @@
 - [Updates and troubleshooting](https://github.com/badhex/OverExile/wiki/Updates-and-troubleshooting)
 - [Development](https://github.com/badhex/OverExile/wiki/Development)
 
-[Downloads](https://github.com/badhex/OverExile/releases) · [Report a bug](https://github.com/badhex/OverExile/issues/new?template=bug_report.md)
+[Downloads](https://github.com/badhex/OverExile/releases) · [Report a bug or request a feature](https://github.com/badhex/OverExile/issues/new/choose)

@@ -1,8 +1,8 @@
 ## Compare your character with a build
 
-Open the passive tree in PoE1 or PoE2 and select your build in Solved Exile. If both games are running, focus the one you want. Opening its passive tree selects **Tree** in the matching planner. You can then select another planner tab. In **Game tree**, use the game's controls to pan, zoom, and allocate passives.
+Open the game’s passive tree with your bound shortcut (default **P**) or the mouse and select a build in Solved Exile. If both games are running, focus the one you want. OverExile opens **Tree** when it sees **Passive Skills** or **Refund Passives** in PoE2, or **Skills** in PoE1. Use the game’s controls to pan, zoom, or spend points. Press **Esc** to close the tree.
 
-![PoE2 with the optional cyan path overlay, red differences, and Solved Exile’s DPS Node power inspector.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/passive-tree.png)
+![PoE2’s passive tree with the Thrashing Vines build selected, red off-build marks, and green DPS Node power percentages.](https://raw.githubusercontent.com/badhex/OverExile/main/assets/overexile-live-node-power.png)
 
 The colored dots and percentage labels show the selected **Node power** calculation.
 
@@ -18,9 +18,9 @@ The colored dots and percentage labels show the selected **Node power** calculat
 
 Release a key or mouse button in the game or overlay to refresh the guides. OverExile takes one image of the game window and uses it for Passives, Items, and Skills. A vertical wheel turn also triggers a refresh. Several quick turns share one capture after zoom settles. This is the default on every launch.
 
-In 0.5.0, OverExile waits 650 ms after the game input that opens the passive tree so the tree can appear before the capture. If the tree takes longer to draw or was already open when you started OverExile, release an unbound key with the tree visible to refresh it.
+If the tree was already open when you started OverExile, or the game takes a moment to draw it, release an unbound key with the tree title visible.
 
-When you drag the game tree, the colored marks and Node power disappear from the first movement until you release the mouse. The planner panels stay visible. Hovering over a passive, item, or menu and leaving the game idle take no game screenshots.
+When you drag the game tree, the colored marks and Node power disappear until you release the mouse. Moving the pointer to an edge of the game window also hides them while the tree pans. Move back inside and release a key or mouse button, or turn the wheel, to redraw them. The planner panels stay visible. Hovering and idle time take no game screenshots.
 
 ### Follow a build in PoE2
 
@@ -46,7 +46,7 @@ In PoE1, the overlay recognizes allocated mastery icons. Passives added by equip
 
 - When OverExile draws the planned path in fallback mode, a connection can reach a visible planned neighbor inside the **Controlled Metamorphosis Diamond** radius.
 - Around **Cooked**, **Throatseeker**, and **Efficient Casting**, red marks follow verified allocated connections through the bright background. The copper pulse on an available passive no longer produces a false red mark.
-- The overlay can recognize the tree from the **Passive Skills** title when a tooltip covers the **Weapon Set** controls. The controls can also identify the tree when the title is hidden.
+- The first capture needs the **Passive Skills** or **Refund Passives** title. Once the planner is open, other tree controls can keep it visible while a tooltip covers the title.
 - The early-game layout with Skill Points, both Weapon Set rows, and Search also supports the overlay before the Ascendancy Points row appears.
 
 ## Inspect an unallocated passive
@@ -62,7 +62,7 @@ When OverExile matches the passive, Solved Exile’s tooltip shows its effect on
 
 ## Compare items and skills in game
 
-Select a build in Solved Exile. Use the mouse-and-keyboard layout and open the panel for your game.
+Select a build in Solved Exile. In PoE2’s mouse-and-keyboard layout, OverExile follows your bound **Inventory** and **Skills** keys (defaults **I** and **G**). If you open a panel with the mouse, keep its title visible as it opens.
 
 | Game and panel | Where to open the guide | What you can compare |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ Select a build in Solved Exile. Use the mouse-and-keyboard layout and open the p
 | PoE2 **Skills** | Select **Skills guide** at the panel’s lower-right edge, level with the Items guide button. | Your socketed gems and the build’s skill and support gems |
 | PoE2 **Gemcutting** | Open an Uncut Gem and select the game’s **OverExile** filter. | An Uncut Skill Gem shows the build’s active skills. An Uncut Support Gem shows their linked supports. |
 
-In PoE2, open both panels to keep both buttons visible and place the active guide between them. In 0.4.1 the buttons keep their **Items guide** and **Skills guide** labels while a guide is open. Select the other button to switch guides. Select the active button again to close the guide.
+In PoE2, open both panels to keep both guide buttons visible. Select either button to show its guide between the panels. Select the active button again to close it.
 
 Select a guide item or gem to inspect it. Click an empty area of the translucent frame to interact with PoE2. If only the guide buttons are visible over the passive tree, **Ctrl+K** still opens planner search.
 
@@ -86,7 +86,7 @@ The **Items guide** opens with **Stash** collapsed so the equipment can use the 
 ### Search for an item on trade
 
 1. Select an item in Solved Exile’s **Items** tab or in the in-game **Items guide**.
-2. In the item inspector, select **Trade** beside **Copy**. The official trade site opens in your default browser for the active game.
+2. In the item inspector, select **Trade** beside **Copy**. The official trade site opens in your browser with **In-Person or Instant Buyout** selected for the active game.
 3. To search a particular league, choose it in Solved Exile under **Trade → Search options → League**, then open the item’s **Trade** button again. With no league selected, OverExile looks up the current softcore challenge league on poe.ninja.
 
 Unique items use their name and available base type. Other items use their base, rarity, and matching implicit or explicit modifiers. A single positive roll becomes a minimum, so a ring with **+40 to maximum Life** also finds rings with a higher roll. You can refine the filters on the trade site.

@@ -9,11 +9,13 @@ Select the **OverExile** version button in the upper-right bar to open **Config 
 
 OverExile highlights the selected entry and its settings card. The **↻** button beside the version reopens the same profile and realm. When an update is ready, its tooltip names the version it will install. [Reload or update the overlay](https://github.com/badhex/OverExile/wiki/Updates-and-troubleshooting#reload-the-overlay)
 
+Select **Report bug** in this section or the bug icon beside **Reload** to open the GitHub report form in your browser. [Report a problem](https://github.com/badhex/OverExile/wiki/Updates-and-troubleshooting#report-a-problem)
+
 In **0.2.1**, open **OverExile** beside **Compare**. That version uses **Allocated: Off/On** for matching passives. Version 0.2.2 adds the color editors.
 
 ## Adjust panel opacity
 
-Open **Config → OverExile → Panel opacity**. Each slider starts at **100%**, the planner’s normal appearance. In OverExile 0.5.0, setting **Left panel** to **50%** lets you see the game through your character stats in both Config and Game tree. At **0%**, the panel disappears. Changes apply immediately, and your planner profile remembers each slider separately.
+Open **Config → OverExile → Panel opacity**. To see the game through your character stats, set **Left panel** to **50%**. To dim several areas together, move **Global opacity**. Lowering it by 10 points takes panels at 55% and 74% to 45% and 64%. Each slider stops at 0% or 100%, and your profile saves the settings.
 
 | Slider | Area it changes |
 | --- | --- |
@@ -23,8 +25,13 @@ Open **Config → OverExile → Panel opacity**. Each slider starts at **100%**,
 | **Build toolbar** | The row with the current build and its actions |
 | **Section tabs** | The navigation row with **Tree**, **Items**, **Skills**, and **Config** |
 | **Tree controls** | The controls over the passive tree, including node search and **Node power** |
+| **Items guide**, **Skills guide**, **Guide buttons** | The gear comparison, gem comparison, and buttons that open them |
+| **Game tree highlights and Node Power** | The paths, marks, and percentages OverExile draws. PoE2 sets the appearance of its native Build Planner hints. |
+| **Tooltips**, **Dropdowns and menus**, **Notifications** | Planner tooltips, menus, and notices |
 
-![The six Panel opacity sliders, with Left panel set to 70% and the others at 100%.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/panel-opacity-048.png)
+At **0%**, that area becomes transparent. To make everything visible again, open the OverExile system tray menu and select **Reset overlay opacity**. This returns all sliders to **100%**.
+
+![Individual panel opacity controls with Left panel set to 70%.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/panel-opacity-048.png)
 
 ## Change the highlight colors
 
@@ -50,7 +57,7 @@ OverExile saves the colors and **Show allocated** in the planner profile.
 
 Enable **Config → OverExile → Hide allocated passives in the PoE2 in-game guide** to trim completed branches from `OverExile.build`. The switch defaults to **off**. Your Solved Exile build keeps its full tree and skill gems.
 
-Open **Passive Skills** and release a key or finish a pan with the branch visible. An unfinished branch keeps its first connection to the allocated tree. If OverExile has seen unfinished branches at both ends of an allocated path in the same weapon set, it keeps the connecting path too. **Show allocated** controls the marks drawn by the desktop overlay. [Follow a build in PoE2](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
+Open **Passive Skills** and release a key or finish a pan with the branch visible. Each unfinished branch keeps its first connection to the allocated tree. Where PoE2 already lights the path between spent nodes, the guide can omit those nodes. For a gap in the same weapon set, it keeps the endpoints needed to draw the connection. **Show allocated** controls the marks drawn by the desktop overlay. [Follow a build in PoE2](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
 
 ## Choose passive tooltips
 
