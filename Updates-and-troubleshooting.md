@@ -21,7 +21,9 @@ If **Retry** still appears after you sign in, save any planner edits and reload 
 
 ## Install an update
 
-A complete managed installation checks at startup and every six hours by default. The updater checks the archive against `SHA256SUMS` and the GitHub asset digest when available.
+For the Linux Flatpak, quit OverExile, download the newer bundle, and install it over the previous version to retain your profile. [Flatpak installation](https://github.com/badhex/OverExile/wiki/Installation#linux-flatpak)
+
+A complete managed archive installation checks at startup and every six hours by default. The updater checks the archive against `SHA256SUMS` and the GitHub asset digest when available.
 
 1. Save any planner edits.
 2. Select **Check for updates** in the tray.

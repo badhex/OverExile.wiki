@@ -1,8 +1,9 @@
-Run commands from the extracted release folder. For file paths that contain spaces, enclose the path in quotes.
+For native archives, run commands from the extracted release folder. Flatpak commands work from any directory. For file paths that contain spaces, enclose the path in quotes.
 
 | Platform | Show the installed version | Show the available flags |
 | --- | --- | --- |
-| Linux | `./overexile --version` | `./overexile --help` |
+| Linux Flatpak | `flatpak run io.github.badhex.OverExile --version` | `flatpak run io.github.badhex.OverExile --help` |
+| Linux native archive | `./overexile --version` | `./overexile --help` |
 | Windows PowerShell | `.\overexile.exe --version` | `.\overexile.exe --help` |
 | macOS | `./OverExile.app/Contents/MacOS/overexile --version` | `./OverExile.app/Contents/MacOS/overexile --help` |
 

@@ -1,15 +1,38 @@
-Download your platform’s archive and `SHA256SUMS` from the same published release. Place both files in an empty folder. [Latest published release](https://github.com/badhex/OverExile/releases/latest) · [Latest checksums](https://github.com/badhex/OverExile/releases/latest/download/SHA256SUMS)
+Download the package and `SHA256SUMS` from the same release. Place both files in an empty folder. The 0.5.7 Linux Flatpak is available as a preview. [Stable desktop archives](https://github.com/badhex/OverExile/releases/latest) · [Linux Flatpak preview](https://github.com/badhex/OverExile/releases/tag/v0.5.7-flatpak.2)
 
-| Computer | Archive filename ending |
+| Computer | Download filename ending |
 | --- | --- |
-| Linux on an Intel or AMD 64-bit PC | `-linux-x86_64.tar.gz` |
+| Linux Flatpak on an Intel or AMD 64-bit PC | `-linux-x86_64.flatpak` |
+| Linux native archive on an Intel or AMD 64-bit PC | `-linux-x86_64.tar.gz` |
 | Windows on an Intel or AMD 64-bit PC | `-windows-x86_64.zip` |
 | macOS on Apple silicon | `-macos-arm64.zip` |
 | macOS on an Intel Mac | `-macos-x86_64.zip` |
 
 The archives contain the app and its updater. Extract the entire archive into a writable folder dedicated to OverExile. Keep the bundled files together. Each archive includes a platform-specific `RUNTIME.md`.
 
-## Linux
+## Linux Flatpak
+
+Download the x86-64 Flatpak and its `SHA256SUMS` into the same folder. The installer can fetch the shared GNOME runtime from Flathub on first use. [Flatpak preview](https://github.com/badhex/OverExile/releases/tag/v0.5.7-flatpak.2) · [All release downloads](https://github.com/badhex/OverExile/releases)
+
+```sh
+sha256sum --check --ignore-missing SHA256SUMS
+flatpak install --user ./overexile-v0.5.7-linux-x86_64.flatpak
+flatpak run io.github.badhex.OverExile
+```
+
+Use the filename for the version you downloaded. After installation, you can open **OverExile** from your application menu. Use a windowed or borderless game on X11 or Proton/XWayland. For fullscreen stacking on KDE Wayland, install the native Linux archive. On GNOME, a StatusNotifierItem-compatible tray extension displays the tray menu.
+
+The sandbox has access to standard game settings folders for native Steam and Flatpak Steam. It can write the PoE2 `BuildPlanner/OverExile.build` file. For a custom Steam library or Wine prefix, grant the existing game settings folder and pass its BuildPlanner directory when launching. Replace the sample path with your own.
+
+```sh
+settings="/path/to/Documents/My Games/Path of Exile 2"
+flatpak override --user --filesystem="$settings" io.github.badhex.OverExile
+flatpak run io.github.badhex.OverExile --build-planner "$settings/BuildPlanner"
+```
+
+The Flatpak has its own profile under `~/.var/app/io.github.badhex.OverExile/data/overexile`. Quit OverExile and install the newer bundle with the same command to keep that profile. [Browser build imports and file forwarding](https://github.com/badhex/OverExile/blob/dev/0.5.7/docs/user-guide.md#linux-flatpak)
+
+## Linux native archive
 
 The Linux build targets Ubuntu 26.04 LTS x86-64 or a compatible newer distribution.
 

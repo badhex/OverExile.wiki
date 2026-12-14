@@ -11,6 +11,7 @@ OverExile brings the Solved Exile build planner into Path of Exile 1 (PoE1) and 
 
 | Version | New features |
 | --- | --- |
+| [0.5.7 Flatpak preview](https://github.com/badhex/OverExile/releases/tag/v0.5.7-flatpak.2) | Install the x86-64 Linux bundle. OverExile follows your Solved Exile language and recognizes localized game panel titles. [Flatpak installation](https://github.com/badhex/OverExile/wiki/Installation#linux-flatpak) |
 | [0.5.5](https://github.com/badhex/OverExile/releases/tag/v0.5.5) | Open a GitHub bug report from the bug icon beside **Reload** or from **Config → OverExile → Report bug**. |
 | [0.5.3](https://github.com/badhex/OverExile/releases/tag/v0.5.3) | Use the planner on PoE2’s **Refund Passives** screen. |
 | [0.5.2](https://github.com/badhex/OverExile/releases/tag/v0.5.2) | Adjust **Global opacity**, dim individual guides, tooltips, or **Game tree highlights and Node Power**, and reset opacity from the tray. The PoE2 guide buttons follow your Inventory and Skills keybindings. |
@@ -32,7 +33,7 @@ OverExile brings the Solved Exile build planner into Path of Exile 1 (PoE1) and 
 
 | I want to… | Go to |
 | --- | --- |
-| Install the right archive and check its checksum | [Installation](https://github.com/badhex/OverExile/wiki/Installation) |
+| Install the right package and check its checksum | [Installation](https://github.com/badhex/OverExile/wiki/Installation) |
 | Read the highlights, compare trees, or see Node power | [Feature tour](https://github.com/badhex/OverExile/wiki/Feature-tour) |
 | Adjust panel opacity, change highlight colors, or switch realms | [Configuration](https://github.com/badhex/OverExile/wiki/Configuration) |
 | Import a guide, a build file, or my browser library | [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports) |

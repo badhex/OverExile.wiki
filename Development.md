@@ -21,6 +21,16 @@ On Ubuntu, the bootstrap scripts obtain local development packages. Install a C/
 
 The GTK backend uses GTK 3 and WebKitGTK 4.1. The KDE helper uses Qt 6.8 or newer, WebEngineQuick, WebChannel, LayerShellQt, and KDE GlobalAccel. [Development dependencies](https://github.com/badhex/OverExile/blob/main/docs/development.md)
 
+### Package the Linux Flatpak
+
+Install the release tools and GNOME Platform 51 from Flathub. Run the packaging and tray checks from the matching source tag. The Linux release job builds both the tarball and the Flatpak, then includes both in `SHA256SUMS`. [Dependencies and test setup](https://github.com/badhex/OverExile/blob/dev/0.5.7/docs/development.md#release-maintenance)
+
+```sh
+cargo build --release --locked --bin overexile
+python3 scripts/package-release.py flatpak --version v0.5.7 --binary target/release/overexile --output dist
+bash scripts/test-tray-controller.sh --flatpak dist/overexile-v0.5.7-linux-x86_64.flatpak
+```
+
 ### Windows and macOS
 
 On Windows, install the Microsoft C++ build tools and the WebView2 Evergreen Runtime. On macOS, install the Xcode command-line tools. Then build and open the standalone planner.

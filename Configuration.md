@@ -13,6 +13,12 @@ Select **Report bug** in this section or the bug icon beside **Reload** to open 
 
 In **0.2.1**, open **OverExile** beside **Compare**. That version uses **Allocated: Off/On** for matching passives. Version 0.2.2 adds the color editors.
 
+## Choose a language
+
+OverExile 0.5.7 follows **Settings → Language** in Solved Exile. Choose the interface language to update OverExile’s controls, guide forms, and tray. The available languages are English, German, French, Spanish, Brazilian Portuguese, Russian, Japanese, Korean, Thai, Turkish, Simplified Chinese and Traditional Chinese.
+
+Solved Exile’s game-data language controls item, gem and passive names. You can choose it independently of both the interface language and the PoE client language. Build names and guide authors’ notes keep their original text. For example, you can use French controls, English item names and a German game client. OverExile reads the game headings directly. The detector includes both Chinese scripts and the Turkish headings in PoE2.
+
 ## Adjust panel opacity
 
 Open **Config → OverExile → Panel opacity**. To see the game through your character stats, set **Left panel** to **50%**. To dim several areas together, move **Global opacity**. Lowering it by 10 points takes panels at 55% and 74% to 45% and 64%. Each slider stops at 0% or 100%, and your profile saves the settings.

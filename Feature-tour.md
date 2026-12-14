@@ -1,5 +1,7 @@
 ## Compare your character with a build
 
+The instructions use the English panel names. OverExile also recognizes their in-game translations, including **Passive Fertigkeiten** in German PoE2 and **Passifs** in French PoE1.
+
 Open the game’s passive tree with your bound shortcut (default **P**) or the mouse and select a build in Solved Exile. If both games are running, focus the one you want. OverExile opens **Tree** when it sees **Passive Skills** or **Refund Passives** in PoE2, or **Skills** in PoE1. Use the game’s controls to pan, zoom, or spend points. Press **Esc** to close the tree.
 
 ![PoE2’s passive tree with the Thrashing Vines build selected, red off-build marks, and green DPS Node power percentages.](https://raw.githubusercontent.com/badhex/OverExile/main/assets/overexile-live-node-power.png)
