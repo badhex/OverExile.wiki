@@ -4,9 +4,27 @@ The instructions use the English panel names. OverExile also recognizes their in
 
 Open the game’s passive tree with your bound shortcut (default **P**) or the mouse and select a build in Solved Exile. If both games are running, focus the one you want. OverExile opens **Tree** when it sees **Passive Skills** or **Refund Passives** in PoE2, or **Skills** in PoE1. Use the game’s controls to pan, zoom, or spend points. Press **Esc** to close the tree.
 
-![PoE2’s passive tree with the Thrashing Vines build selected, red off-build marks, and green DPS Node power percentages.](https://raw.githubusercontent.com/badhex/OverExile/main/assets/overexile-live-node-power.png)
+### Current character comparison
 
-The colored dots and percentage labels show the selected **Node power** calculation.
+In the **0.7.0 preview** for PoE2, connect your Path of Exile account under **Builds → Import**. Select a guide and a skill. In the **Skill DPS** panel, **Current** shows your character’s displayed value minus the guide’s displayed value.
+
+![OverExile 0.7.0 over the PoE2 passive tree. Thrashing Vines shows 32,663 Skill DPS and a difference of −22,261 in Current.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/current-character-070.png)
+
+| Stat in this example | Guide | Current difference | Character |
+| --- | ---: | ---: | ---: |
+| Thrashing Vines DPS | 32,663 | −22,261 | 10,402 |
+| Dexterity | 20 | +23 | 43 |
+| Lightning resistance | 28% | +47 points | 75% |
+
+A green plus means the character’s number is higher. A red minus means it is lower. Percentage differences are in percentage points. Equal values and stats without a match stay blank.
+
+Hover over a **Current** cell or focus it with the keyboard to see the total and available calculation steps. Click or press **Enter** to pin the details and **Esc** to close them. The split-panel button beside **Skill DPS** hides or restores the column.
+
+Solved Exile calculates both sides for the same skill, skill part and weapon set. Each build supplies its own gear, gems, passives and configuration. Switch guides freely. Your character stays in **My builds → This device**.
+
+Tracking refreshes every 15 minutes by default while PoE2 is open. To change the interval, turn off tracking or select **Refresh now**, open **Settings → OverExile → Current character**.
+
+### Read the passive tree
 
 | Default mark | What it tells you |
 | --- | --- |
@@ -116,6 +134,8 @@ Use the square switch beside **Compare** on the Classic toolbar. The overlay sta
 Select the switch again to return to the game tree. If **Node power** is enabled, its overlay redraws from the last captured game view as soon as Solved Exile’s calculation is ready.
 
 ## Find a passive or compare its effect
+
+![PoE2’s passive tree with red off-build marks and green DPS Node power percentages.](https://raw.githubusercontent.com/badhex/OverExile/main/assets/overexile-live-node-power.png)
 
 - Enter a name or stat in **Search nodes** to highlight tree matches. In PoE1 the search moves to the right edge when you collapse the sidebar. In PoE2 it leaves room for the game’s controls.
 - Open **Node power** and choose **DPS**, **Defence**, or **Both** to see Solved Exile’s calculation. Editing a passive updates the marks when the calculation finishes. OverExile can recenter the hidden planner tree if its camera loses the nodes visible in-game.

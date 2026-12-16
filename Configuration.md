@@ -1,6 +1,8 @@
 ## Open OverExile settings
 
-Select the **OverExile** version button in the upper-right bar to open **Config → OverExile**. From **Config**, use the control for your pane width.
+In the **0.7.0 preview**, select **Settings → OverExile** or click the **OverExile** version button in the upper-right bar. **Current character** controls [PoE2 character tracking and refresh](https://github.com/badhex/OverExile/wiki/Feature-tour#current-character-comparison). Turn off **Show ascendancy card** to hide the comparison on the ascendancy wheel.
+
+In 0.6.x and earlier, the version button opens **Config → OverExile**. For the **Config** paths on this page, use **Settings** in 0.7.0. In the older layout, choose the control for your pane width.
 
 | Wide pane | Narrow pane |
 | --- | --- |

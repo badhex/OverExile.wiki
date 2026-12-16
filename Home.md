@@ -1,5 +1,13 @@
 OverExile brings the Solved Exile build planner into Path of Exile 1 (PoE1) and Path of Exile 2 (PoE2). Each game has its own planner and build library. [Download the latest release](https://github.com/badhex/OverExile/releases/latest) · [All downloads and full release notes](https://github.com/badhex/OverExile/releases)
 
+## Feature highlights
+
+**[Current character comparison](https://github.com/badhex/OverExile/wiki/Feature-tour#current-character-comparison)** is available in the **0.7.0 preview** for PoE2. The **Current** column in **Skill DPS** shows where your active character is ahead of the guide and where it falls short. Hover over a cell to see the character’s value and the calculation behind it.
+
+![PoE2 passive tree with the Thrashing Vines guide and OverExile’s Current character comparison in the left panel.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/current-character-070.png)
+
+Use **[Game tree](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-your-character-with-a-build)** to follow your passive route. Open **[Items guide or Skills guide](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game)** to compare equipment and gems while playing.
+
 ## Get started
 
 1. [Install OverExile for your platform](https://github.com/badhex/OverExile/wiki/Installation).

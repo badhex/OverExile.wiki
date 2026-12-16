@@ -4,6 +4,7 @@
   - [What's new](https://github.com/badhex/OverExile/wiki/Home#whats-new)
 - [Installation](https://github.com/badhex/OverExile/wiki/Installation)
 - [Feature tour](https://github.com/badhex/OverExile/wiki/Feature-tour)
+  - [Current character comparison](https://github.com/badhex/OverExile/wiki/Feature-tour#current-character-comparison)
   - [PoE2 Build Planner](https://github.com/badhex/OverExile/wiki/Feature-tour#follow-a-build-in-poe2)
   - [Inspect a passive](https://github.com/badhex/OverExile/wiki/Feature-tour#inspect-an-unallocated-passive)
   - [Items and Skills guides](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game)
