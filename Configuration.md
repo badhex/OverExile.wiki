@@ -59,7 +59,7 @@ PoE2 chooses the color of its native planned-passive hints. To see them, open **
 
 ![The Needs allocation (PoE1 only) swatch with its hex field and expanded red, green, and blue sliders.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/color-controls-045.png)
 
-OverExile saves the colors and **Show allocated** in the planner profile.
+OverExile saves the colors and **Show allocated** in the planner profile. The numbered rings for [path guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#path-guidance) stay gold regardless of these settings.
 
 ## Filter completed PoE2 passives
 

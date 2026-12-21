@@ -4,9 +4,52 @@ The instructions use the English panel names. OverExile also recognizes their in
 
 Open the game’s passive tree with your bound shortcut (default **P**) or the mouse and select a build in Solved Exile. If both games are running, focus the one you want. OverExile opens **Tree** when it sees **Passive Skills** or **Refund Passives** in PoE2, or **Skills** in PoE1. Use the game’s controls to pan, zoom, or spend points. Press **Esc** to close the tree.
 
+### Path guidance
+
+In OverExile 0.7.6 or later, open a guide in **Builds** and choose a stage. Open the passive tree (default **P**) and switch to **Game tree**. In both games, the card below **Passives** recommends a notable and names the next passive to take.
+
+With **DPS** and **On build** selected, OverExile recommends **Coming Calamity** for this Ice Shot build. Solved Exile estimates **+15% DPS** for the full six-point route.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/badhex/OverExile/images/overexile-path-card.png" alt="Coming Calamity, 6 points left, +15% DPS. The first passive is Attribute." width="293" align="middle">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/wiki/badhex/OverExile/images/overexile-path-steps.png" alt="Five gold rings trace the route from 1 at the bottom through 2 and 3 to 4 and 5 on the right." width="260" align="middle">
+</p>
+
+Start at the gold **1**. In this example, the first passive is **Attribute**. OverExile numbers up to five steps at a time and updates the route as you spend points in game.
+
+[Open the full Ice Shot tree](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/overexile-path-guidance.png)
+
+#### Choose a priority
+
+OverExile asks Solved Exile to estimate the gain along the shortest connected path to each eligible notable. It compares those gains **per remaining point**, including the cost of travel nodes. Shorter routes win ties.
+
+| Choose | To favor |
+| --- | --- |
+| **DPS** | The largest percentage increase in damage per point. |
+| **Defenses** | The largest percentage gain per point in effective health (EHP) for PoE2 or Life for PoE1. |
+| **Best of both** | The average of both percentage changes per point. A loss in one stat offsets a gain in the other. If only one is measurable, OverExile uses that one. |
+
+The card shows the **whole route’s gain**. In the example, +15% over six points averages 2.5% per point. A three-point route with +9% DPS would rank higher at 3% per point.
+
+#### Stay on build or explore alternatives
+
+- **On build** follows paths within your selected stage. In PoE2, **I** and **II** next to a notable identify its weapon set.
+- **Off build** looks for notables outside your stage within five points of your class start or a shared passive you’ve allocated. If there are none, it compares the nearest reachable alternatives. A route can use shared travel passives from your guide. It avoids weapon-set branches and unspent keystones.
+
+Both settings skip ascendancy wheels and PoE1 cluster jewels. Exploring **Off build** leaves your saved build and in-game guide unchanged. A passive you take outside the guide can still appear in red.
+
+OverExile starts with **Best of both** and **On build** and remembers your choices. Select **×** to pause guidance. Choose any priority to resume.
+
+#### Check an estimate
+
+Solved Exile uses your guide’s gear, skills and settings. OverExile counts guide passives it has seen you allocate. **Off build** also counts observed shared passives outside the guide. Your character’s actual gain can differ.
+
+**Up to** means some allocations are unknown. Pan across your spent passives and release the mouse. **Nearest reachable notable** means the calculator was unavailable or found no measurable gain, so OverExile shows the shortest available route. [Troubleshoot guidance](https://github.com/badhex/OverExile/wiki/Updates-and-troubleshooting#troubleshoot-by-symptom)
+
 ### Current character comparison
 
-In the **0.7.0 preview** for PoE2, connect your Path of Exile account under **Builds → Import**. Select a guide and a skill. In the **Skill DPS** panel, **Current** shows your character’s displayed value minus the guide’s displayed value.
+In PoE2, connect your Path of Exile account under **Builds → Import**. Select a guide and a skill. In the **Skill DPS** panel, **Current** shows your character’s displayed value minus the guide’s displayed value.
 
 ![OverExile 0.7.0 over the PoE2 passive tree. Thrashing Vines shows 32,663 Skill DPS and a difference of −22,261 in Current.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/current-character-070.png)
 
@@ -32,6 +75,7 @@ Tracking refreshes every 15 minutes by default while PoE2 is open. To change the
 | Cyan node or path | OverExile draws a planned passive or connection in PoE1, or with the optional PoE2 fallback. |
 | Red node or path | OverExile detected an allocation outside the selected build. |
 | Muted cyan | The allocation matches the build. Enable **Show allocated** to see it. |
+| Numbered gold ring | [Path guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#path-guidance) suggests this step. Spend your next point at **1**. |
 | Coral ring | The passive matches your tree search. |
 
 ### When the overlay refreshes

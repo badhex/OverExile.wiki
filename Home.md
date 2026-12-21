@@ -2,11 +2,15 @@ OverExile brings the Solved Exile build planner into Path of Exile 1 (PoE1) and 
 
 ## Feature highlights
 
-**[Current character comparison](https://github.com/badhex/OverExile/wiki/Feature-tour#current-character-comparison)** is available in the **0.7.0 preview** for PoE2. The **Current** column in **Skill DPS** shows where your active character is ahead of the guide and where it falls short. Hover over a cell to see the character’s value and the calculation behind it.
+**[Path guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#path-guidance)** in **OverExile 0.7.6** recommends where to spend your next passive points in PoE1 and PoE2. In **Game tree**, pick **DPS**, **Defenses** or **Best of both**. Stay **On build** to follow your guide or switch to **Off build** to explore nearby notables. Start at the gold ring marked **1**.
+
+![Ice Shot in PoE2. The card in the upper left recommends Coming Calamity for an estimated 15% DPS gain over six points. The first five steps appear in gold on the lower right.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/overexile-path-guidance.png)
+
+**[Current character comparison](https://github.com/badhex/OverExile/wiki/Feature-tour#current-character-comparison)** shows how your PoE2 character compares with the guide. Look for the **Current** column under **Skill DPS**. Hover over a cell to see the character’s value and the calculation behind it.
 
 ![PoE2 passive tree with the Thrashing Vines guide and OverExile’s Current character comparison in the left panel.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/current-character-070.png)
 
-Use **[Game tree](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-your-character-with-a-build)** to follow your passive route. Open **[Items guide or Skills guide](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game)** to compare equipment and gems while playing.
+Open **[Items guide or Skills guide](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game)** to compare equipment and gems while playing.
 
 ## Get started
 
@@ -19,6 +23,7 @@ Use **[Game tree](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-
 
 | Version | New features |
 | --- | --- |
+| [0.7.6](https://github.com/badhex/OverExile/blob/main/docs/releases/v0.7.6.md) | [Follow a recommended passive path](https://github.com/badhex/OverExile/wiki/Feature-tour#path-guidance) by damage, defense or both. In PoE2, expand **Missing gems** in the Skills guide to see which gems to cut, move or level. |
 | [0.5.7 Flatpak preview](https://github.com/badhex/OverExile/releases/tag/v0.5.7-flatpak.2) | Install the x86-64 Linux bundle. OverExile follows your Solved Exile language and recognizes localized game panel titles. [Flatpak installation](https://github.com/badhex/OverExile/wiki/Installation#linux-flatpak) |
 | [0.5.5](https://github.com/badhex/OverExile/releases/tag/v0.5.5) | Open a GitHub bug report from the bug icon beside **Reload** or from **Config → OverExile → Report bug**. |
 | [0.5.3](https://github.com/badhex/OverExile/releases/tag/v0.5.3) | Use the planner on PoE2’s **Refund Passives** screen. |
@@ -42,6 +47,7 @@ Use **[Game tree](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-
 | I want to… | Go to |
 | --- | --- |
 | Install the right package and check its checksum | [Installation](https://github.com/badhex/OverExile/wiki/Installation) |
+| Decide where to spend my next passive points | [Path guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#path-guidance) |
 | Read the highlights, compare trees, or see Node power | [Feature tour](https://github.com/badhex/OverExile/wiki/Feature-tour) |
 | Adjust panel opacity, change highlight colors, or switch realms | [Configuration](https://github.com/badhex/OverExile/wiki/Configuration) |
 | Import a guide, a build file, or my browser library | [Builds and imports](https://github.com/badhex/OverExile/wiki/Builds-and-imports) |
