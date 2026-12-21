@@ -2,6 +2,8 @@ OverExile brings the Solved Exile build planner into Path of Exile 1 (PoE1) and 
 
 ## Feature highlights
 
+**[Upgrade guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#upgrade-guidance)** in the **0.7.7 preview** helps you decide what to change first in PoE2. Open **Guidance** beside **Notes** to compare equipment, gems and passive points against your selected guide loadout. Use the checklist in the sidebar or open it full screen.
+
 **[Path guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#path-guidance)** in **OverExile 0.7.6** recommends where to spend your next passive points in PoE1 and PoE2. In **Game tree**, pick **DPS**, **Defenses** or **Best of both**. Stay **On build** to follow your guide or switch to **Off build** to explore nearby notables. Start at the gold ring marked **1**.
 
 ![Ice Shot in PoE2. The card in the upper left recommends Coming Calamity for an estimated 15% DPS gain over six points. The first five steps appear in gold on the lower right.](https://raw.githubusercontent.com/wiki/badhex/OverExile/images/overexile-path-guidance.png)
@@ -23,6 +25,7 @@ Open **[Items guide or Skills guide](https://github.com/badhex/OverExile/wiki/Fe
 
 | Version | New features |
 | --- | --- |
+| 0.7.7 preview | [Rank upgrades in Guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#upgrade-guidance), [import a guide with the OE button](https://github.com/badhex/OverExile/wiki/Builds-and-imports#import-a-guide-by-url) and see the ascendancy card only when the guide differs from your ascendancy. |
 | [0.7.6](https://github.com/badhex/OverExile/blob/main/docs/releases/v0.7.6.md) | [Follow a recommended passive path](https://github.com/badhex/OverExile/wiki/Feature-tour#path-guidance) by damage, defense or both. In PoE2, expand **Missing gems** in the Skills guide to see which gems to cut, move or level. |
 | [0.5.7 Flatpak preview](https://github.com/badhex/OverExile/releases/tag/v0.5.7-flatpak.2) | Install the x86-64 Linux bundle. OverExile follows your Solved Exile language and recognizes localized game panel titles. [Flatpak installation](https://github.com/badhex/OverExile/wiki/Installation#linux-flatpak) |
 | [0.5.5](https://github.com/badhex/OverExile/releases/tag/v0.5.5) | Open a GitHub bug report from the bug icon beside **Reload** or from **Config → OverExile → Report bug**. |
@@ -47,6 +50,7 @@ Open **[Items guide or Skills guide](https://github.com/badhex/OverExile/wiki/Fe
 | I want to… | Go to |
 | --- | --- |
 | Install the right package and check its checksum | [Installation](https://github.com/badhex/OverExile/wiki/Installation) |
+| Decide whether to upgrade equipment, gems or passives in PoE2 | [Upgrade guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#upgrade-guidance) |
 | Decide where to spend my next passive points | [Path guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#path-guidance) |
 | Read the highlights, compare trees, or see Node power | [Feature tour](https://github.com/badhex/OverExile/wiki/Feature-tour) |
 | Adjust panel opacity, change highlight colors, or switch realms | [Configuration](https://github.com/badhex/OverExile/wiki/Configuration) |

@@ -4,15 +4,15 @@ Open **Builds → Import** in the planner for your game. OverExile keeps PoE1 an
 | --- | --- |
 | Public build guide or Path of Building share for the active game | Use **Import a guide**. [Guide import support by site](#guide-import-support-by-site) |
 | Mobalytics guide URL on 0.2.2 | Use **Import a Mobalytics guide** to import one variant. |
-| A planner build code | Use **Paste a build**. |
-| A supported build file | Use **File**. |
+| A planner build code | Use **Paste code or link**. |
+| A supported build file | Use **Upload file**. |
 | Local builds in another browser profile | Export the library with the bundled browser companion. |
 
 <a name="import-a-guide-in-030"></a>
 
 ## Import a guide by URL
 
-1. Open **Builds → Import → Import a guide**.
+1. Open **Builds → Import**. In the **0.7.7 preview**, select **Import a guide** with the **OE** icon beside **Upload file**. In older layouts, expand **Import a guide** below the import options.
 2. Paste the public HTTPS link into **Guide URL**. The **?** beside the field lists the supported sites for the active game.
 3. Select **Load guide**.
 4. Choose what to import.
@@ -31,6 +31,8 @@ The import screen shows progress while the build opens. If prompted, choose whet
 ![Plant Druid Perfected with options to import the full guide or the selected Act 1 variant.](https://raw.githubusercontent.com/badhex/OverExile/8b674d9c1535abe776b91e0a7af0e4806e596cdb9b4607f3edf0c386b0e430ce/docs/screenshots/overexile-build-importer.png)
 
 Open the in-game **Items guide** or **Skills guide** to compare the selected stage with your character. [Compare items and skills in game](https://github.com/badhex/OverExile/wiki/Feature-tour#compare-items-and-skills-in-game)
+
+For PoE2 in the **0.7.7 preview**, open [Guidance beside Notes](https://github.com/badhex/OverExile/wiki/Feature-tour#upgrade-guidance) to see which changes to your character would help most. Switching the guide loadout updates the checklist.
 
 ## Track guide updates
 
@@ -88,9 +90,9 @@ In **0.2.2**, open **Builds → Import → Import a Mobalytics guide**. Paste th
 
 ## Paste a code or choose a file
 
-For a code, select **Paste a build**. Paste into the focused field with **Ctrl+V** or **Command+V** on macOS. Follow the planner’s import prompt.
+For a code, select **Paste code or link** (**Paste a build** in older layouts). Paste into the focused field with **Ctrl+V** or **Command+V** on macOS. Follow the planner’s import prompt.
 
-For a file, select **File** and choose the build in the file picker. **Cancel** returns you to the import panel. Save the resulting build in Solved Exile.
+For a file, select **Upload file** (**File** in older layouts) and choose the build in the file picker. **Cancel** returns you to the import panel. Save the resulting build in Solved Exile.
 
 ## Move a browser library
 

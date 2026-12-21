@@ -4,6 +4,36 @@ The instructions use the English panel names. OverExile also recognizes their in
 
 Open the game’s passive tree with your bound shortcut (default **P**) or the mouse and select a build in Solved Exile. If both games are running, focus the one you want. OverExile opens **Tree** when it sees **Passive Skills** or **Refund Passives** in PoE2, or **Skills** in PoE1. Use the game’s controls to pan, zoom, or spend points. Press **Esc** to close the tree.
 
+### Upgrade guidance
+
+In the **0.7.7 preview**, use **Guidance** to decide what to upgrade next on your PoE2 character.
+
+1. [Connect your character](#current-character-comparison) under **Builds → Import**. Open the guide and select the loadout you want to work toward.
+2. Open **Guidance** beside **Notes** on the right. If the sidebar is closed, open the Inspector. Check the character, refresh time and target loadout. After switching characters, choose **Refresh now**.
+3. Pick **DPS**, **Defenses** or **Best of both**. The highlighted **Next upgrade** has the largest estimated gain for that priority. Change the guide loadout to compare against another stage.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/badhex/OverExile/images/overexile-guidance.png" alt="Ice Shot with Best of both selected. Cultist Bow leads at +60.89% DPS. Plate Belt adds 11.13% EHP." width="380">
+</p>
+
+This Ice Shot character would gain an estimated **60.89% DPS** from switching to **Cultist Bow**. If survival matters more, swapping to **Plate Belt** would add **11.13% effective hit points** (EHP). Each estimate starts from the same character snapshot. Refresh after an upgrade to see what comes next.
+
+| Priority | What moves a change to the top |
+| --- | --- |
+| **DPS** | The largest percentage increase in damage for the guide’s main skill on your character |
+| **Defenses** | The largest percentage increase in EHP |
+| **Best of both** | The highest average of the DPS and EHP percentage changes, including losses |
+
+Solved Exile tests one change at a time on a copy of your character. Guidance considers equipment from the selected stage, support changes, the next gem level and reachable guide passives. Prices do not affect the order. To plan a route across several passive points, use [Path guidance](#path-guidance).
+
+Expand **Other guide changes** to review missing skills, unmet requirements and changes with no measured gain for your priority. If Guidance cannot identify the guide skill on your character, choose **Defenses** to rank by EHP.
+
+#### Use the checklist
+
+- Select the diagonal arrows beside **Refresh now** to open the full-screen view. Press **Esc** or **×** to return to the same list in the sidebar.
+- Mark an upgrade **Done** once you make it in game. Choose **Dismiss** if you prefer your own item or skill. Open **Done or dismissed** and select **Restore** to bring an entry back.
+- OverExile keeps progress on this device for each character, saved build and loadout. Checklist actions never spend points, equip items or edit the guide.
+
 ### Path guidance
 
 In OverExile 0.7.6 or later, open a guide in **Builds** and choose a stage. Open the passive tree (default **P**) and switch to **Game tree**. In both games, the card below **Passives** recommends a notable and names the next passive to take.
@@ -87,6 +117,10 @@ If the tree was already open when you started OverExile, or the game takes a mom
 When you drag the game tree, the colored marks and Node power disappear until you release the mouse. Moving the pointer to an edge of the game window also hides them while the tree pans. Move back inside and release a key or mouse button, or turn the wheel, to redraw them. The planner panels stay visible. Hovering and idle time take no game screenshots.
 
 ### Follow a build in PoE2
+
+In the **0.7.7 preview**, expand the ascendancy wheel in **Game tree**. If your ascendancy differs from the guide’s, the **Guide ascendancy** card shows the target ascendancy and its planned allocations. When your ascendancy matches, the card stays hidden even if you spent points differently. To hide it for every build, turn off **Settings → OverExile → Show ascendancy card**.
+
+Some ascendancies share a wheel layout. OverExile checks your recently refreshed last-played character to tell them apart. If your ascendancy could still match the guide, the card stays hidden.
 
 1. In Solved Exile, open your build and choose the stage you want to follow.
 2. Open **Passive Skills**. Select the **Build Planner** button at the upper left. If **Active Build** already shows **OverExile**, you’re ready. Otherwise, choose **OverExile** from the list. Its description names your current Solved Exile build.

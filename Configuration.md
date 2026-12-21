@@ -1,6 +1,8 @@
 ## Open OverExile settings
 
-In the **0.7.0 preview**, select **Settings → OverExile** or click the **OverExile** version button in the upper-right bar. **Current character** controls [PoE2 character tracking and refresh](https://github.com/badhex/OverExile/wiki/Feature-tour#current-character-comparison). Turn off **Show ascendancy card** to hide the comparison on the ascendancy wheel.
+Select **Settings → OverExile** or click the **OverExile** version button in the upper-right bar. **Current character** controls [PoE2 character tracking and refresh](https://github.com/badhex/OverExile/wiki/Feature-tour#current-character-comparison). The **0.7.7 preview** uses this character for [Guidance](https://github.com/badhex/OverExile/wiki/Feature-tour#upgrade-guidance).
+
+In the **0.7.7 preview**, **Show ascendancy card** displays the guide’s ascendancy and planned allocations when your ascendancy differs. A matching ascendancy keeps the wheel clear. Turn the setting off to hide the card for all builds.
 
 In 0.6.x and earlier, the version button opens **Config → OverExile**. For the **Config** paths on this page, use **Settings** in 0.7.0. In the older layout, choose the control for your pane width.
 
